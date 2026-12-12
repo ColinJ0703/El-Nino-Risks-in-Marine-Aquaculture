@@ -1,0 +1,77 @@
+Current display or note,Original identifier,Description,Source or location
+Extended Data Fig. 1,Extended Data Fig. 1,Historical response to major El Niño events,Main/Extended_Data_Fig_1/Data.xlsx | Extended_Data_Fig_1_SourceData.xlsx | original analysis
+Extended Data Fig. 2,Fig. 9 (former Fig. S6) and main Fig. 1,"Historical producer losses, mapped gross risk and ENRF",Main/Extended_Data_Fig_2/Data.xlsx | Extended_Data_Fig_2_SourceData.xlsx | Figure1_SourceData.xlsx (22_common64_absolute_risks)
+Extended Data Fig. 3,Main Fig. 2d and Fig. 12d (current Fig. S9d),China–Peru losses at observed and common production scales and Shapley decomposition,Main/Extended_Data_Fig_3/Data.xlsx | Extended_Data_Fig_3_SourceData.xlsx | Figure2_SourceData.xlsx (Main_d_all100_gross_ranks and S12d_balanced61_components)
+Extended Data Fig. 4,Fig. S16 and Supplementary Data 3,Spatial distribution of the risk–supply concentration gap and Japan’s origin shares.,Main/Extended_Data_Fig_4/Data.xlsx | Extended_Data_Fig_4_SourceData.xlsx | Supplementary_Data_3_full_csv.zip
+Extended Data Fig. 5,Extended Data Fig. 3,Standardized comparison across strong El Niño episodes,Main/Extended_Data_Fig_5/Data.xlsx | Extended_Data_Fig_5_SourceData.xlsx | Supplementary_Data_2_full_csv_updated.zip (event totals) | Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Seasonal/Checks/02_Event_Comparison_and_Extrapolation/qa.json (historical cap)
+Extended Data Fig. 6,Extended Data Fig. 4,"2027 producer losses, destination ENRF, risk correlations and foreign-origin ENRF map.",Main/Extended_Data_Fig_6/Data.xlsx | Extended_Data_Fig_6_SourceData.xlsx | Supplementary Data 2
+Extended Data Fig. 7,QA/Alternative_Supply_Weights.csv,US sourcing under 200 alternative weights,Main/Extended_Data_Fig_7/Data.xlsx | Extended_Data_Fig_7_SourceData.xlsx | original analysis
+Table S1,Table 1,Historical model and event-window omission estimates,Supplementary_Data_1.xlsx (sheet Table01)
+Table S2,New sensitivity analysis,Sensitivity to the annual exposure window,Supplementary_Data_1.xlsx (Annual_Exposure_Window) | Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/SI/Part1/Data/Annual_Exposure_Window/results.csv | Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/SI/Part1/Data/Annual_Exposure_Window/paired_refits.csv
+Table S3,Table 24,Conditional production-share errors,Supplementary_Data_2_full_csv_updated.zip/01_Holdout_Evaluation/scores_and_paired_uncertainty.csv
+Table S4,Table 6,Local-heat interactions for marine animal production,Supplementary_Data_1.xlsx (sheet Table06)
+Table S5,Table 7,Fish production response ratios and original coefficients,Supplementary_Data_1.xlsx (sheet Table07)
+Table S6,Table 8,Marine animal outcome checks on the same records,Supplementary_Data_1.xlsx (sheet Table08)
+Table S7,Table 10,Fish socioeconomic specification sensitivity,Supplementary_Data_1.xlsx (sheet Table10)
+Table S8,Table 9,Complete chlorophyll component coefficients and association products,Supplementary_Data_1.xlsx (sheet Table09)
+Table S9,Table 11,"Four-model production, value and protein risk",Supplementary_Data_1.xlsx (sheet Table11)
+Table S10,Table 12,Consumer mapping coverage and foreign risk shares,Supplementary_Data_1.xlsx (sheet Table12)
+Table S11,Table 13,Rank correlations between production risk and consumer risk,Supplementary_Data_1.xlsx (sheet Table13)
+Table S12,Table 14,Seasonal RONI strength probabilities for the November 2026 issue,Supplementary_Data_1.xlsx (sheet Table14)
+Table S13,Table 15,Seasonal model members and weighting,Supplementary_Data_1.xlsx (sheet Table15)
+Table S14,Table 16,Primary annual static and distributed-lag production contrasts,Supplementary_Data_1.xlsx (sheet Table16)
+Table S15,Table 17,Background and tail sensitivity for 2027,Supplementary_Data_1.xlsx (sheet Table17)
+Table S16,Table 18,Historical climate input diagnostics,Supplementary_Data_1.xlsx (sheet Table18_a) | Supplementary_Data_1.xlsx (sheet Table18_b)
+Table S17,Table 25,Production losses at the fixed 2027 baseline,Supplementary_Data_2_full_csv_updated.zip/02_Event_Comparison_and_Extrapolation/global_event_results.csv | Supplementary_Data_2_full_csv_updated.zip/02_Event_Comparison_and_Extrapolation/country_event_results.csv
+Table S18,Table 26,Paired exceedance and exposure-cap sensitivity,Supplementary_Data_2_full_csv_updated.zip/02_Event_Comparison_and_Extrapolation/paired_exceedance_probabilities.csv | Supplementary_Data_2_full_csv_updated.zip/02_Event_Comparison_and_Extrapolation/extrapolation_capping_results.csv
+Table S19,Table 31,Coverage denominators for the seasonal network,Supplementary_Data_2_full_csv_updated.zip/Task3_Spatial_Mismatch_and_Coverage_20261127/coverage_denominators.csv
+Table S20,Table 27,Focal 2027 producer losses,Supplementary_Data_2_full_csv_updated.zip/03_2027_Supply_Network_Risk/producer_2027_all.csv
+Table S21,Table 28,Destination forecasts and source decomposition,Supplementary_Data_2_full_csv_updated.zip/03_2027_Supply_Network_Risk/consumer_2027_all.csv
+Table S22,Table 29,Producer–destination rank alignment,Supplementary_Data_2_full_csv_updated.zip/Task3_Spatial_Mismatch_and_Coverage_20261127/spearman_summary.csv | Supplementary_Data_2_full_csv_updated.zip/Task3_Spatial_Mismatch_and_Coverage_20261127/top5_overlap_summary.csv | Supplementary_Data_2_full_csv_updated.zip/04_Matched_Risk_Scales/spearman_matched_scales.csv | Supplementary_Data_2_full_csv_updated.zip/04_Matched_Risk_Scales/top5_overlap_matched_scales.csv
+Table S23,Table 30,Largest foreign risk-transmission links,Supplementary_Data_2_full_csv_updated.zip/03_2027_Supply_Network_Risk/top_foreign_edges_eligible.csv
+Table S24,Table 19,Focal-country production and cumulative mapped gross risk,Supplementary_Data_1.xlsx (sheet Table19)
+Table S25,Table 20,Time-targeted capacity allocation and budget resets,Supplementary_Data_1.xlsx (sheet Table20)
+Table S26,Table 21,"Source protection, US sourcing and overlap accounting",Supplementary_Data_1.xlsx (sheet Table21)
+Table S27,Table 22,Complete conditional sensitivity in US mapped gross risk,Supplementary_Data_1.xlsx (sheet Table22_a) | Supplementary_Data_1.xlsx (sheet Table22_b)
+Table S28,Table 23,Origin-weight cap and non-worsening sourcing checks,Supplementary_Data_1.xlsx (sheet Table23)
+Table S29,Table 2,Joint annual lag coefficients,Supplementary_Data_1.xlsx (sheet Table02)
+Table S30,Table 3,Paired refit empirical ranges for dynamic contrasts,Supplementary_Data_1.xlsx (sheet Table03)
+Table S31,Table 4,Distributed lag specification comparisons,Supplementary_Data_1.xlsx (sheet Table04)
+Table S32,Table 5,Lead diagnostics under alternative clustering,Supplementary_Data_1.xlsx (sheet Table05)
+Fig. S1,Figs. 1 and 3,Historical production response and event-window sensitivity.,SI/Part1/Fig_S01/Data.zip | Archived Figs. 1 and 3 combined. Source tables retained by original panel.
+Fig. S2,Fig. 2,Paired parameter uncertainty and country deletion diagnostics.,SI/Part1/Fig_S02/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S3,Fig. 4,Model response and exposure support.,SI/Part1/Fig_S03/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S4,Fig. 5,Sensitivity to exposure grouping.,SI/Part1/Fig_S04/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S5,Fig. 6,Annual loss uncertainty and sample composition.,SI/Part1/Fig_S05/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S6,Fig. 8,Producer losses and consumer risk origins.,SI/Part1/Fig_S06/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S7,Fig. 7b,Relative producer and consumer risks.,SI/Part1/Fig_S07/Data.csv | Archived Fig. 7b retained. Fig. 7a is summarized in Note 1 and its complete coefficient grid remains in the archive.
+Fig. S8,Fig. 26 (former Fig. S3),Conditional production-share evaluation,SI/Part1/Fig_S08/Data.xlsx | Supplementary_Fig_S8_SourceData.xlsx | Supplementary Data 2
+Fig. S9,Fig. 12,Coastal exposure diagnostics and modelled loss accounting.,SI/Part2/Fig_S09/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S10,Fig. 13,Inference and country influence diagnostics.,SI/Part2/Fig_S10/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S11,Fig. 14,Chlorophyll components and complete association products.,SI/Part2/Fig_S11/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S12,Fig. 15,Global long-term joint uncertainty.,SI/Part3/Fig_S12/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S13,Extended Data Fig. 2,Changes in signed net losses,SI/Part3/Fig_S13/Data.xlsx | Supplementary_Fig_S13_SourceData.xlsx | original analysis
+Fig. S14,Fig. 16,Production-growth sensitivity.,SI/Part3/Fig_S14/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S15,Fig. 17,Individual signed accounting contributions.,SI/Part3/Fig_S15/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S16,New,HHI scatter for covered supply and mapped gross risk in 137 eligible destinations.,SI/Part3/Fig_S16/Data.csv | Supplementary_Data_3_full_csv.zip or Supplementary_Data_3.xlsx.
+Fig. S17,Fig. 18,Spatial distribution of future burden.,SI/Part3/Fig_S17/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S18,Fig. 19,Near-term climate paths and exposure support.,SI/Part3/Fig_S18/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S19,Fig. 20,Conditional production impacts.,SI/Part3/Fig_S19/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S20,Fig. 21,Climate and scenario sensitivities.,SI/Part3/Fig_S20/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S21,Fig. 22,Historical climate-input checks.,SI/Part3/Fig_S21/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S22,Table 29 matched-scale outputs,2027 producer losses versus total and foreign-origin mapped risk,SI/Part3/Fig_S22/Data.xlsx | Supplementary_Fig_S22_SourceData.xlsx | Supplementary Data 2
+Fig. S23,Fig. 24,Outcomes of source protection.,SI/Part4/Fig_S23/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S24,Fig. 23,Time-targeted capacity allocation and overlapping benefits.,SI/Part4/Fig_S24/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S25,Fig. 25,"Capacity allocation, source protection and sourcing.",SI/Part4/Fig_S25/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S26,Fig. 10,Matched annual lag responses.,SI/Part2/Fig_S26/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Fig. S27,Fig. 11,Sensitivity of joint lag associations.,SI/Part2/Fig_S27/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
+Supplementary Note 1,1,Historical production response and uncertainty,See matching note and table/figure identifiers in archives.
+Supplementary Note 2,7,Independent evaluation using 2021–2024 production records,See matching note and table/figure identifiers in archives.
+Supplementary Note 3,3,National loss differences and potential modifiers,See matching note and table/figure identifiers in archives.
+Supplementary Note 4,4,Long-term loss burden and contributions of growth,See matching note and table/figure identifiers in archives.
+Supplementary Note 5,5,Seasonal forecast application for 2026–2027,See matching note and table/figure identifiers in archives.
+Supplementary Note 6,8,Standardized comparison of El Niño episodes,See matching note and table/figure identifiers in archives.
+Supplementary Note 7,9,2027 seasonal production and consumer risk mapping,See matching note and table/figure identifiers in archives.
+Supplementary Note 8,6,"Source protection, capacity and sourcing",See matching note and table/figure identifiers in archives.
+Supplementary Note 9,2,Timing of production responses,See matching note and table/figure identifiers in archives.
+Supplementary Note 10,New,Concentration and cross-market overlap of mapped gross risk by origin,Supplementary Data 3 and addendum/concentration/market_overlap.py.
