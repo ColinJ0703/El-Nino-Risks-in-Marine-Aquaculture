@@ -1,0 +1,10 @@
+[
+  {
+    "helper": "easyplot_py.py",
+    "location": "Main/Reproduction/Inputs/Main/Figure2/Plotting/code/easyplot_py.py"
+  },
+  {
+    "helper": "audit_panel_alignment.py",
+    "location": "Main/Reproduction/Inputs/Main/Figure2/Plotting/code/audit_panel_alignment.py"
+  }
+]

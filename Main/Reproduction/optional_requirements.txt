@@ -1,0 +1,8 @@
+# Optional packages used by additional plotting, quality checks, and reference scripts.
+# Install the main environment first. No upstream downloads are bundled here.
+# XML and PDF handling for supplementary artwork preparation and inspection:
+lxml
+pypdfium2
+PyMuPDF
+# Rebuild the original LOWESS calibration with the archived reference scripts:
+statsmodels

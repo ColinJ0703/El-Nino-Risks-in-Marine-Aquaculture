@@ -1,0 +1,3 @@
+﻿input_filename,included_in_package,size_bytes,sha256,source_description,source_url
+sst.mnmean.nc,no,90095715,ef61d97774bda4cc21324a8ce33059ac826101590c0da9911ec1ceb8bcf357b7,NOAA ERSSTv6 monthly SST NetCDF,https://www.ncei.noaa.gov/data/ersst/v6/netcdf/
+ne_10m_admin_0_countries.zip,no,4930492,ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6,"Natural Earth 10m Admin-0 Countries ZIP, version in supplied archive metadata",https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/
