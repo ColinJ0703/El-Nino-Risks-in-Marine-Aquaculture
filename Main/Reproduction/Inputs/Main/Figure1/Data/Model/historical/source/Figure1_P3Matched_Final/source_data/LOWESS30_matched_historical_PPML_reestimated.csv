@@ -1,0 +1,3 @@
+model_id,exposure,outcome,beta,se_country_year_two_way,ci95_low_t30,ci95_high_t30,p_t30,N,countries,years,fixed_effects,country_specific_linear_trends,design_rank
+P3_ANIMAL_LOWESS30_MATCHED_LOADING_TREND_1990_2020,LOWESS30 Nino residual warm excess × independently re-estimated LOWESS30 coastal loading,animal_total_tonnes,-0.8276547241906798,0.32006336885783876,-1.4813113266800273,-0.17399812170133233,0.01481263838700242,2466,100,31,country + year,True,227
+P3_ANIMAL_LOWESS30_MATCHED_LOADING_NO_TREND_1990_2020,LOWESS30 Nino residual warm excess × independently re-estimated LOWESS30 coastal loading,animal_total_tonnes,-0.774218086937009,0.756191010829337,-2.318566160056355,0.770129986182337,0.3140965913451739,2466,100,31,country + year,False,131

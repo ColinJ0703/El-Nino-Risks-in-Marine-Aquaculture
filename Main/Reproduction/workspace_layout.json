@@ -1,0 +1,1744 @@
+{
+  "Marine_Aquaculture_Panel_Data.xlsx": [
+    "reference/Marine_Aquaculture_Panel_Data.xlsx"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part1/Calculation/Holdout/task1.py": [
+    "addendum/Supplementary_Analyses_20261127/code/task1.py"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/SI/Part1/Data/Annual_Exposure_Window/SI_Table_S2.csv": [
+    "reference/Annual_Exposure_Window/SI_Table_S2.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/SI/Part1/Data/Annual_Exposure_Window/annual_exposure.csv": [
+    "reference/Annual_Exposure_Window/annual_exposure.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/SI/Part1/Data/Annual_Exposure_Window/paired_refits.csv": [
+    "reference/Annual_Exposure_Window/paired_refits.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/SI/Part1/Data/Annual_Exposure_Window/results.csv": [
+    "reference/Annual_Exposure_Window/results.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/SI/Part1/Data/Annual_Exposure_Window/verification.json": [
+    "reference/Annual_Exposure_Window/verification.json"
+  ],
+  "SI/Part1/Fig_S08/Data.xlsx": [
+    "reference/Supplementary_Fig_S8_SourceData.xlsx"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part1/Plotting/historical/code/response_diagnostics_figure.py": [
+    "original/Reproduction/workflow/historical/code/response_diagnostics_figure.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part1/Plotting/historical/code/response_support_figure.py": [
+    "original/Reproduction/workflow/historical/code/response_support_figure.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part1/Plotting/historical/code/ridge_response_panel.py": [
+    "original/Reproduction/workflow/historical/code/ridge_response_panel.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part1/Plotting/historical/code/supplementary_figures.py": [
+    "original/Reproduction/workflow/historical/code/supplementary_figures.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part1/Plotting/historical/code/two_stage_figures.py": [
+    "original/Reproduction/workflow/historical/code/two_stage_figures.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part2/Calculation/lags/code/analyze_lags.py": [
+    "original/Reproduction/workflow/lags/code/analyze_lags.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part2/Calculation/lags/code/verify_lags.py": [
+    "original/Reproduction/workflow/lags/code/verify_lags.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part2/Calculation/national_inputs/JT/Figure2/broader_evidence_20261119/code/expand_evidence.py": [
+    "original/Reproduction/workflow/national_inputs/JT/Figure2/broader_evidence_20261119/code/expand_evidence.py"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Data/Model/national_inputs/Results/Grid_Matching/data/SST_exposure/country_monthly_coastal_ssta_1950_2020.csv.gz": [
+    "original/Reproduction/workflow/national_inputs/Results/Grid_Matching/data/SST_exposure/country_monthly_coastal_ssta_1950_2020.csv.gz"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Calculation/Concentration/audit_top_supply_vs_risk.py": [
+    "addendum/concentration/audit_top_supply_vs_risk.py",
+    "publication/addendum/concentration/audit_top_supply_vs_risk.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Calculation/Concentration/compare_2027_hhi.py": [
+    "addendum/concentration/compare_2027_hhi.py",
+    "publication/addendum/concentration/compare_2027_hhi.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Calculation/Concentration/concentration_sensitivities.py": [
+    "addendum/concentration/concentration_sensitivities.py",
+    "publication/addendum/concentration/concentration_sensitivities.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Calculation/Concentration/fitted_concentration_source_data.py": [
+    "addendum/concentration/fitted_concentration_source_data.py",
+    "publication/addendum/concentration/fitted_concentration_source_data.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Calculation/Concentration/market_overlap.py": [
+    "addendum/concentration/market_overlap.py",
+    "publication/addendum/concentration/market_overlap.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Calculation/Concentration/package_source_data.py": [
+    "addendum/concentration/package_source_data.py",
+    "publication/addendum/concentration/package_source_data.py"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Calculation/Concentration/requirements.txt": [
+    "addendum/concentration/requirements.txt",
+    "publication/addendum/concentration/requirements.txt"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Calculation/Concentration/source_data_notes.txt": [
+    "addendum/concentration/source_data_README.txt",
+    "publication/addendum/concentration/source_data_README.txt"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Calculation/Matched_Risk/01_artis.py": [
+    "matched_risk_audit/01_artis.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Calculation/Matched_Risk/02_matched_risk.py": [
+    "matched_risk_audit/02_matched_risk.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Calculation/Matched_Risk/audit_common.py": [
+    "matched_risk_audit/audit_common.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Calculation/Seasonal/common.py": [
+    "addendum/Supplementary_Analyses_20261127/code/common.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Calculation/Seasonal/spatial_overlap_audit.py": [
+    "addendum/Supplementary_Analyses_20261127/Task3_Spatial_Mismatch_and_Coverage_20261127/spatial_overlap_audit.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Calculation/Seasonal/task2.py": [
+    "addendum/Supplementary_Analyses_20261127/code/task2.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Calculation/Seasonal/task3.py": [
+    "addendum/Supplementary_Analyses_20261127/code/task3.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Calculation/nearterm/code/check_climate.py": [
+    "original/Reproduction/workflow/nearterm/code/check_climate.py"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Hindcast/CLIMATE_HINDCAST_SHA256SUMS.txt": [
+    "original/CLIMATE_HINDCAST_SHA256SUMS.txt"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Hindcast/Climate_Hindcast_Provenance.csv": [
+    "original/Climate_Hindcast_Provenance.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Hindcast/Climate_Hindcast_Requirements.txt": [
+    "original/Climate_Hindcast_Requirements.txt"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Hindcast/Reproduction/workflow/nearterm/results/NMME_201811_raw_member_anomalies.csv": [
+    "original/Reproduction/workflow/nearterm/results/NMME_201811_raw_member_anomalies.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Hindcast/Reproduction/workflow/nearterm/results/NMME_201911_raw_member_anomalies.csv": [
+    "original/Reproduction/workflow/nearterm/results/NMME_201911_raw_member_anomalies.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Hindcast/Reproduction/workflow/nearterm/results/NMME_202011_raw_member_anomalies.csv": [
+    "original/Reproduction/workflow/nearterm/results/NMME_202011_raw_member_anomalies.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Hindcast/Reproduction/workflow/nearterm/results/NMME_202111_raw_member_anomalies.csv": [
+    "original/Reproduction/workflow/nearterm/results/NMME_202111_raw_member_anomalies.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Hindcast/Reproduction/workflow/nearterm/results/NMME_202211_raw_member_anomalies.csv": [
+    "original/Reproduction/workflow/nearterm/results/NMME_202211_raw_member_anomalies.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Hindcast/Reproduction/workflow/nearterm/results/NMME_202311_raw_member_anomalies.csv": [
+    "original/Reproduction/workflow/nearterm/results/NMME_202311_raw_member_anomalies.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Hindcast/Reproduction/workflow/nearterm/results/NMME_202411_raw_member_anomalies.csv": [
+    "original/Reproduction/workflow/nearterm/results/NMME_202411_raw_member_anomalies.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Hindcast/Reproduction/workflow/nearterm/results/NMME_202511_raw_member_anomalies.csv": [
+    "original/Reproduction/workflow/nearterm/results/NMME_202511_raw_member_anomalies.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Matched_Risk/ARTIS_Table29_Inputs_Provenance.json": [
+    "addendum/ARTIS_Table29_Inputs_Provenance.json"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Seasonal/Checks/01_Holdout_Evaluation/qa.json": [
+    "addendum/QA/01_Holdout_Evaluation/qa.json"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Seasonal/Checks/02_Event_Comparison_and_Extrapolation/qa.json": [
+    "addendum/QA/02_Event_Comparison_and_Extrapolation/qa.json"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Seasonal/Checks/03_2027_Supply_Network_Risk/qa.json": [
+    "addendum/QA/03_2027_Supply_Network_Risk/qa.json"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Seasonal/Checks/Publication_figures/independent_event_validation_qa.json": [
+    "addendum/QA/Publication_figures/independent_event_validation_qa.json",
+    "addendum/QA/Publication_figures/standardized_event_comparison_qa.json"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Seasonal/Checks/Publication_figures/seasonal_supply_network_risk_qa.json": [
+    "addendum/QA/Publication_figures/seasonal_supply_network_risk_qa.json"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Seasonal/Checks/Task3_Spatial_Mismatch_and_Coverage_20261127/direct_edge_crosschecks.csv": [
+    "addendum/QA/Task3_Spatial_Mismatch_and_Coverage_20261127/direct_edge_crosschecks.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Seasonal/Checks/Task3_Spatial_Mismatch_and_Coverage_20261127/Audit_Record.json": [
+    "addendum/QA/Task3_Spatial_Mismatch_and_Coverage_20261127/Audit_Record.json"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Seasonal/Checks/Checks.json": [
+    "addendum/QA/Checks.json"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Seasonal/requirements.txt": [
+    "addendum/requirements.txt"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Seasonal/Analysis_Input_Checksums.json": [
+    "addendum/Analysis_Input_Checksums.json"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Data/Seasonal/Integration_Input_Checksums.json": [
+    "addendum/Integration_Input_Checksums.json"
+  ],
+  "SI/Tables/Supplementary_Data_2_full_csv_updated.zip": [
+    "reference/Supplementary_Data_2_full_csv_updated.zip",
+    "figure_sources/Main/Reproduction/Inputs/SI/Part3/Data/Supplementary_Data_2_full_csv_updated.zip"
+  ],
+  "SI/Tables/Supplementary_Data_2_updated.xlsx": [
+    "reference/Supplementary_Data_2_updated.xlsx"
+  ],
+  "SI/Tables/Supplementary_Data_3.xlsx": [
+    "reference/Supplementary_Data_3.xlsx"
+  ],
+  "SI/Tables/Supplementary_Data_3_full_csv.zip": [
+    "reference/Supplementary_Data_3_full_csv.zip",
+    "figure_sources/Main/Reproduction/Inputs/SI/Part3/Data/Supplementary_Data_3_full_csv.zip"
+  ],
+  "SI/Part3/Fig_S13/Data.xlsx": [
+    "reference/Supplementary_Fig_S13_SourceData.xlsx"
+  ],
+  "SI/Part3/Fig_S22/Data.xlsx": [
+    "reference/Supplementary_Fig_S22_SourceData.xlsx"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Plotting/Concentration/plot_concentration.py": [
+    "addendum/concentration/plot_concentration.py",
+    "publication/addendum/concentration/plot_concentration.py",
+    "figure_sources/Main/Reproduction/Inputs/SI/Part3/Plotting/Concentration/plot_concentration.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Plotting/Concentration/plot_concentration_map.py": [
+    "addendum/concentration/plot_concentration_map.py",
+    "publication/addendum/concentration/plot_concentration_map.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Plotting/Seasonal/figures.py": [
+    "addendum/Supplementary_Analyses_20261127/code/figures.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Plotting/Seasonal/plot_audit.py": [
+    "addendum/Supplementary_Analyses_20261127/Task3_Spatial_Mismatch_and_Coverage_20261127/plot_audit.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Plotting/Seasonal/plot_integration.py": [
+    "addendum/plot_integration.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Plotting/figure3/code/build_component_SI.py": [
+    "original/Reproduction/workflow/figure3/code/build_component_SI.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Plotting/figure3/code/build_spatial_SI.py": [
+    "original/Reproduction/workflow/figure3/code/build_spatial_SI.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part3/Plotting/figure3/code/plot_new_SI.py": [
+    "original/Reproduction/workflow/figure3/code/plot_new_SI.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part4/Calculation/Global_Adaptation/analyze_global_adaptation.py": [
+    "addendum/global_adaptation/analyze_global_adaptation.py"
+  ],
+  "SI/Tables/Supplementary_Data_4.zip": [
+    "reference/Supplementary_Data_4.zip"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part4/Plotting/figure4/code/build_SI4.py": [
+    "original/Reproduction/workflow/figure4/code/build_SI4.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part4/Plotting/figure4/code/build_SI5.py": [
+    "original/Reproduction/workflow/figure4/code/build_SI5.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part4/Plotting/figure4/code/build_SI6.py": [
+    "original/Reproduction/workflow/figure4/code/build_SI6.py"
+  ],
+  "SI/Tables/Supplementary_Data_1.xlsx": [
+    "reference/Supplementary_Data_1.xlsx"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Calculation/Model/checks/audit_exploratory.py": [
+    "original/Reproduction/checks/audit_exploratory.py"
+  ],
+  "Main/Reproduction/Calculation/Model/checks/audit_numeric.py": [
+    "original/Reproduction/checks/audit_numeric.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Calculation/Model/checks/audit_response_signs.py": [
+    "original/Reproduction/checks/audit_response_signs.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Calculation/Model/checks/audit_upstream.py": [
+    "original/Reproduction/checks/audit_upstream.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Calculation/Model/run.py": [
+    "original/Reproduction/run.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Calculation/Model/supplementary_style/export_png.py": [
+    "original/Reproduction/workflow/supplementary_style/export_png.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Calculation/Model/supplementary_style/render_svg.cjs": [
+    "original/Reproduction/workflow/supplementary_style/render_svg.cjs"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Calculation/Model/supplementary_style/style_si_figures.py": [
+    "original/Reproduction/workflow/supplementary_style/style_si_figures.py"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Data/Model/input_checksums.txt": [
+    "original/Reproduction/PACKAGE_SHA256SUMS.txt"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Data/Model/reference/audit/FAO2026_scope_reconciliation.csv": [
+    "addendum/Reproduction/Analysis_Package/Reproduction/reference/audit/FAO2026_scope_reconciliation.csv",
+    "original/Reproduction/reference/audit/FAO2026_scope_reconciliation.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Data/Model/reference/audit/figure_export_checks.json": [
+    "original/Reproduction/reference/audit/figure_export_checks.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Data/Model/reference/audit/workbook_checks.json": [
+    "original/Reproduction/reference/audit/workbook_checks.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Data/Model/requirements.txt": [
+    "original/Reproduction/requirements.txt"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Data/Model/supplementary_style/figure_text_rules.json": [
+    "original/Reproduction/workflow/supplementary_style/figure_text_rules.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Data/Model/supplementary_style/input_artwork.zip": [
+    "original/Reproduction/workflow/supplementary_style/input_artwork.zip"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Data/Provenance/CMIP6_MPI_source_manifest.csv": [
+    "addendum/Provenance/CMIP6_MPI_source_manifest.csv",
+    "original/Provenance/CMIP6_MPI_source_manifest.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Data/Provenance/DNV_reference_anchor_checks.csv": [
+    "addendum/Provenance/DNV_reference_anchor_checks.csv",
+    "original/Provenance/DNV_reference_anchor_checks.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Data/Provenance/DNV_reference_extension_checks.json": [
+    "addendum/Provenance/DNV_reference_extension_checks.json",
+    "original/Provenance/DNV_reference_extension_checks.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Data/Provenance/FAO_14_and_26_exclusion_sensitivity.json": [
+    "addendum/Provenance/FAO_14_and_26_exclusion_sensitivity.json",
+    "original/Provenance/FAO_14_and_26_exclusion_sensitivity.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Data/Provenance/FAO_26_archived_zero_comparison.csv": [
+    "addendum/Provenance/FAO_26_archived_zero_comparison.csv",
+    "original/Provenance/FAO_26_archived_zero_comparison.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Data/Provenance/SST_snapshot_rebuild_checks.json": [
+    "addendum/Provenance/SST_snapshot_rebuild_checks.json",
+    "original/Provenance/SST_snapshot_rebuild_checks.json"
+  ],
+  "Main/Reproduction/Data/Provenance/Source_Access.csv": [
+    "addendum/Provenance/Source_Access.csv",
+    "original/Provenance/Source_Access.csv"
+  ],
+  "Main/Reproduction/Data/Provenance/archived_2026-10-29_country_year_panel.dta": [
+    "addendum/Provenance/archived_2026-10-29_country_year_panel.dta",
+    "original/Provenance/archived_2026-10-29_country_year_panel.dta"
+  ],
+  "Main/Reproduction/Data/Provenance/historical_grid_source_manifest.csv": [
+    "addendum/Provenance/historical_grid_source_manifest.csv",
+    "original/Provenance/historical_grid_source_manifest.csv",
+    "original/Reproduction/workflow/monthly_climate/source_inputs_manifest.csv"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Plotting/geographic_basemap.py": [
+    "publication/geographic_basemap.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Plotting/publication_ed_figures.py": [
+    "publication/publication_ed_figures.py",
+    "figure_sources/Main/Reproduction/Plotting/publication_ed_figures.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Plotting/publication_figures.py": [
+    "publication/publication_figures.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Plotting/publication_main_figures.py": [
+    "publication/publication_main_figures.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Plotting/publication_s13_map.py": [
+    "publication/publication_s13_map.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Plotting/publication_si_figures.py": [
+    "publication/publication_si_figures.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Plotting/render_publication_si.cjs": [
+    "publication/render_publication_si.cjs"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Plotting/revise_si_plates.py": [
+    "publication/revise_si_plates.py"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Plotting/submission_numbering.json": [
+    "publication/submission_numbering.json"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Provenance/geodata/source_manifest.json": [
+    "original/Reproduction/workflow/figure4/geodata/source_manifest.json"
+  ],
+  "Main/Extended_Data_Fig_1/Data.xlsx": [
+    "reference/Extended_Data_Fig_1_SourceData.xlsx"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Extended_Data_Fig_1/Plotting/plot_extended_data.py": [
+    "original/Reproduction/workflow/extended_data/plot_extended_data.py",
+    "figure_sources/Main/Reproduction/Inputs/Main/Extended_Data_Fig_1/Plotting/plot_extended_data.py"
+  ],
+  "Main/Extended_Data_Fig_2/Data.xlsx": [
+    "reference/Extended_Data_Fig_2_SourceData.xlsx"
+  ],
+  "Main/Extended_Data_Fig_3/Data.xlsx": [
+    "reference/Extended_Data_Fig_3_SourceData.xlsx"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Extended_Data_Fig_3/Plotting/plot_scale_history.py": [
+    "publication/extended_data/plot_scale_history.py"
+  ],
+  "Main/Extended_Data_Fig_4/Data.xlsx": [
+    "reference/Extended_Data_Fig_4_SourceData.xlsx"
+  ],
+  "Main/Extended_Data_Fig_5/Data.xlsx": [
+    "reference/Extended_Data_Fig_5_SourceData.xlsx"
+  ],
+  "Main/Extended_Data_Fig_6/Data.xlsx": [
+    "reference/Extended_Data_Fig_6_SourceData.xlsx"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Extended_Data_Fig_6/Plotting/plot_seasonal_network.py": [
+    "publication/extended_data/plot_seasonal_network.py",
+    "figure_sources/Main/Reproduction/Inputs/Main/Extended_Data_Fig_6/Plotting/plot_seasonal_network.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Extended_Data_Fig_6/Plotting/seasonal_foreign_enrf_map.py": [
+    "publication/extended_data/seasonal_foreign_enrf_map.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Extended_Data_Fig_7/Calculation/audit_alternative_supply_weights.py": [
+    "original/Reproduction/checks/audit_alternative_supply_weights.py"
+  ],
+  "Main/Extended_Data_Fig_7/Data.xlsx": [
+    "reference/Extended_Data_Fig_7_SourceData.xlsx"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure1/Calculation/Model/historical/code/package_delivery.py": [
+    "original/Reproduction/workflow/historical/code/package_delivery.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure1/Calculation/Model/historical/source/two_stage_inputs/original_loading_code.py": [
+    "original/Reproduction/workflow/historical/source/two_stage_inputs/original_loading_code.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure1/Calculation/historical/code/annual_response_panel.py": [
+    "original/Reproduction/workflow/historical/code/annual_response_panel.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure1/Calculation/historical/code/check_risk_sensitivity.py": [
+    "original/Reproduction/workflow/historical/code/check_risk_sensitivity.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure1/Calculation/historical/code/estimate_event_sensitivity.py": [
+    "original/Reproduction/workflow/historical/code/estimate_event_sensitivity.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure1/Calculation/historical/code/estimate_ridge_diagnostics.py": [
+    "original/Reproduction/workflow/historical/code/estimate_ridge_diagnostics.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure1/Calculation/historical/code/infer_panel_a.py": [
+    "original/Reproduction/workflow/historical/code/infer_panel_a.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure1/Calculation/historical/code/ppml_resampling.py": [
+    "original/Reproduction/workflow/historical/code/ppml_resampling.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure1/Calculation/historical/code/reconstruct_ppml_for_panel_a.py": [
+    "original/Reproduction/workflow/historical/code/reconstruct_ppml_for_panel_a.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure1/Calculation/historical/code/reference/rebuild_A0_LOWESS30_matched_loading_original.py": [
+    "original/Reproduction/workflow/historical/code/reference/rebuild_A0_LOWESS30_matched_loading_original.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure1/Calculation/historical/code/strengthen_evidence.py": [
+    "original/Reproduction/workflow/historical/code/strengthen_evidence.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure1/Calculation/historical/code/validate_annual_response.py": [
+    "original/Reproduction/workflow/historical/code/validate_annual_response.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure1/Calculation/historical/code/validate_two_stage.py": [
+    "original/Reproduction/workflow/historical/code/validate_two_stage.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure1/Calculation/historical/code/verify_seal.py": [
+    "original/Reproduction/workflow/historical/code/verify_seal.py"
+  ],
+  "Main/Figure1/Data.xlsx": [
+    "reference/Figure1_SourceData.xlsx"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_panel_a/reconstruction_QA.json": [
+    "original/Reproduction/workflow/historical/analysis_panel_a/reconstruction_QA.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_panel_a_joint/joint_inference_QA.json": [
+    "original/Reproduction/workflow/historical/analysis_panel_a_joint/joint_inference_QA.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_ridge/plan.json": [
+    "original/Reproduction/workflow/historical/analysis_ridge/plan.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_two_stage/numerical_verification.json": [
+    "original/Reproduction/workflow/historical/analysis_two_stage/numerical_verification.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_two_stage/run_provenance.json": [
+    "original/Reproduction/workflow/historical/analysis_two_stage/run_provenance.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/audit/accounting_independent.json": [
+    "original/Reproduction/workflow/historical/audit/accounting_independent.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/audit/annual_response_QA.json": [
+    "original/Reproduction/workflow/historical/audit/annual_response_QA.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/audit/annual_validation.json": [
+    "original/Reproduction/workflow/historical/audit/annual_validation.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/audit/delivery_QA.json": [
+    "original/Reproduction/workflow/historical/audit/delivery_QA.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/audit/event_selection.json": [
+    "original/Reproduction/workflow/historical/audit/event_selection.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/audit/event_sensitivity_QA.json": [
+    "original/Reproduction/workflow/historical/audit/event_sensitivity_QA.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/audit/figure_QA.json": [
+    "original/Reproduction/workflow/historical/audit/figure_QA.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/audit/frozen_output_signatures.json": [
+    "original/Reproduction/workflow/historical/audit/frozen_output_signatures.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/audit/ridge_diagnostics_QA.json": [
+    "original/Reproduction/workflow/historical/audit/ridge_diagnostics_QA.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/audit/risk_sensitivity_QA.json": [
+    "original/Reproduction/workflow/historical/audit/risk_sensitivity_QA.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/audit/supplements_QA.json": [
+    "original/Reproduction/workflow/historical/audit/supplements_QA.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/audit/two_stage_QA.json": [
+    "original/Reproduction/workflow/historical/audit/two_stage_QA.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/audit/two_stage_validation.json": [
+    "original/Reproduction/workflow/historical/audit/two_stage_validation.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/audit/version_transition_v2.json": [
+    "original/Reproduction/workflow/historical/audit/version_transition_v2.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/notes/Additional_Analysis_Plan_20261114.txt": [
+    "original/Reproduction/workflow/historical/notes/Additional_Analysis_Plan_20261114.txt"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/notes/Historical_Results_Notes.txt": [
+    "original/Reproduction/workflow/historical/notes/Historical_Results_Notes.txt"
+  ],
+  "Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/source/Figure1_P3Matched_Final/source_data/LOWESS30_matched_historical_PPML_reestimated.csv": [
+    "original/Reproduction/workflow/historical/source/Figure1_P3Matched_Final/source_data/LOWESS30_matched_historical_PPML_reestimated.csv",
+    "original/Reproduction/workflow/lags/inputs/LOWESS30_matched_historical_PPML_reestimated.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/source/two_stage_inputs/Source_Notes.txt": [
+    "original/Reproduction/workflow/historical/source/two_stage_inputs/README.txt"
+  ],
+  "Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/source/two_stage_inputs/loading_summary.csv": [
+    "original/Reproduction/workflow/historical/source/two_stage_inputs/loading_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/monthly_climate/nino34_monthly_reconstructed_1949_2021.csv": [
+    "original/Reproduction/workflow/monthly_climate/nino34_monthly_reconstructed_1949_2021.csv",
+    "original/Reproduction/workflow/nearterm/inputs/local/historical_monthly.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/A_annual_modelled_losses.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/A_annual_modelled_losses.csv",
+    "original/Reproduction/workflow/historical/data/A_annual_modelled_losses.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/A_displayed_effect_comparisons.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/A_displayed_effect_comparisons.csv",
+    "original/Reproduction/workflow/historical/data/A_displayed_effect_comparisons.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/A_event_sensitivity.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/A_event_sensitivity.csv",
+    "original/Reproduction/workflow/historical/data/A_event_sensitivity.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/A_exposure_distribution.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/A_exposure_distribution.csv",
+    "original/Reproduction/workflow/historical/data/A_exposure_distribution.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/A_exposure_year_support.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/A_exposure_year_support.csv",
+    "original/Reproduction/workflow/historical/data/A_exposure_year_support.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/A_group_estimates_and_joint_CI.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/A_group_estimates_and_joint_CI.csv",
+    "original/Reproduction/workflow/historical/data/A_group_estimates_and_joint_CI.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/A_main_model_effect.csv": [
+    "addendum/Reproduction/Analysis_Package/Reproduction/workflow/nearterm/inputs/local/static_point.csv",
+    "original/Part1/Source_Data/csv/Figure1/data/A_main_model_effect.csv",
+    "original/Reproduction/workflow/historical/data/A_main_model_effect.csv",
+    "original/Reproduction/workflow/nearterm/inputs/local/static_point.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/A_model_response_curve.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/A_model_response_curve.csv",
+    "original/Reproduction/workflow/historical/data/A_model_response_curve.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/A_ridge_density.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/A_ridge_density.csv",
+    "original/Reproduction/workflow/historical/data/A_ridge_density.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/A_ridge_event_draws.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/A_ridge_event_draws.csv",
+    "original/Reproduction/workflow/historical/data/A_ridge_event_draws.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/A_ridge_event_summary.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/A_ridge_event_summary.csv",
+    "original/Reproduction/workflow/historical/data/A_ridge_event_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/B_mean_positive_ENSO_exposure.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/B_mean_positive_ENSO_exposure.csv",
+    "original/Reproduction/workflow/historical/data/B_mean_positive_ENSO_exposure.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/C_main_relative_loss_callouts.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/C_main_relative_loss_callouts.csv",
+    "original/Reproduction/workflow/historical/data/C_main_relative_loss_callouts.csv"
+  ],
+  "Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/C_producer_gross_loss.csv": [
+    "addendum/Reproduction/Source_Data/csv/Figure1/data/C_producer_gross_loss.csv",
+    "original/Part1/Source_Data/csv/Figure1/data/C_producer_gross_loss.csv",
+    "original/Reproduction/workflow/historical/data/C_producer_gross_loss.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/C_top6_absolute_and_relative_loss.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/C_top6_absolute_and_relative_loss.csv",
+    "original/Reproduction/workflow/historical/data/C_top6_absolute_and_relative_loss.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/D_all_geographic_source_decomposition.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/D_all_geographic_source_decomposition.csv",
+    "original/Reproduction/workflow/historical/data/D_all_geographic_source_decomposition.csv"
+  ],
+  "Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/D_consumer_ENRF.csv": [
+    "addendum/Reproduction/Source_Data/csv/Figure1/data/D_consumer_ENRF.csv",
+    "original/Part1/Source_Data/csv/Figure1/data/D_consumer_ENRF.csv",
+    "original/Reproduction/workflow/historical/data/D_consumer_ENRF.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/D_top5_consumer_source_decomposition.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/D_top5_consumer_source_decomposition.csv",
+    "original/Reproduction/workflow/historical/data/D_top5_consumer_source_decomposition.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/Figure1_key_results.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/Figure1_key_results.csv",
+    "original/Reproduction/workflow/historical/data/Figure1_key_results.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/SI_annual_balanced61_countries.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/SI_annual_balanced61_countries.csv",
+    "original/Reproduction/workflow/historical/data/SI_annual_balanced61_countries.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/SI_beta_sensitivity_grid.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/SI_beta_sensitivity_grid.csv",
+    "original/Reproduction/workflow/historical/data/SI_beta_sensitivity_grid.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/SI_common64_absolute_risks.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/SI_common64_absolute_risks.csv",
+    "original/Reproduction/workflow/historical/data/SI_common64_absolute_risks.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/SI_consumer_beta_sensitivity.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/SI_consumer_beta_sensitivity.csv",
+    "original/Reproduction/workflow/historical/data/SI_consumer_beta_sensitivity.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/SI_global_PPML_contrasts.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/SI_global_PPML_contrasts.csv",
+    "original/Reproduction/workflow/historical/data/SI_global_PPML_contrasts.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/SI_grouping_sensitivity.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/SI_grouping_sensitivity.csv",
+    "original/Reproduction/workflow/historical/data/SI_grouping_sensitivity.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/SI_leave_one_country_out.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/SI_leave_one_country_out.csv",
+    "original/Reproduction/workflow/historical/data/SI_leave_one_country_out.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/SI_model_specifications.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/SI_model_specifications.csv",
+    "original/Reproduction/workflow/historical/data/SI_model_specifications.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/SI_paired_relative_risks.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/SI_paired_relative_risks.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/SI_producer_beta_sensitivity.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/SI_producer_beta_sensitivity.csv",
+    "original/Reproduction/workflow/historical/data/SI_producer_beta_sensitivity.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/SI_two_stage_consumer_intervals.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/SI_two_stage_consumer_intervals.csv",
+    "original/Reproduction/workflow/historical/data/SI_two_stage_consumer_intervals.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/SI_two_stage_draw_metrics.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/SI_two_stage_draw_metrics.csv",
+    "original/Reproduction/workflow/historical/data/SI_two_stage_draw_metrics.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/SI_two_stage_fit_draws.csv": [
+    "addendum/Reproduction/Analysis_Package/Reproduction/workflow/nearterm/inputs/local/static_fit_draws.csv",
+    "original/Part1/Source_Data/csv/Figure1/data/SI_two_stage_fit_draws.csv",
+    "original/Reproduction/workflow/adaptation/JT/Figure3/v14/inputs/uncertainty_diagnostic/static_fit_draws.csv",
+    "original/Reproduction/workflow/historical/data/SI_two_stage_fit_draws.csv",
+    "original/Reproduction/workflow/longterm/inputs/uncertainty_diagnostic/static_fit_draws.csv",
+    "original/Reproduction/workflow/nearterm/inputs/local/static_fit_draws.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Figure1/data/SI_two_stage_producer_intervals.csv": [
+    "original/Part1/Source_Data/csv/Figure1/data/SI_two_stage_producer_intervals.csv",
+    "original/Reproduction/workflow/historical/data/SI_two_stage_producer_intervals.csv"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure1/Plotting/code/build_figure1.py": [
+    "original/Reproduction/workflow/historical/code/build_figure1.py"
+  ],
+  "Main/Figure2/Data.xlsx": [
+    "reference/Figure2_SourceData.xlsx"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/v54/accounting_QA.json": [
+    "original/Part2/Source_Data/csv/Figure2/v54/accounting_QA.json"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/v54/accounting_uncertainty_QA.json": [
+    "original/Part2/Source_Data/csv/Figure2/v54/accounting_uncertainty_QA.json"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure2/Plotting/code/audit_panel_alignment.py": [
+    "original/Reproduction/workflow/figure2/code/audit_panel_alignment.py",
+    "original/Reproduction/workflow/figure4/code/audit_panel_alignment.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure2/Plotting/code/easyplot_py.py": [
+    "original/Reproduction/workflow/figure2/code/easyplot_py.py",
+    "original/Reproduction/workflow/figure3/code/easyplot_py.py",
+    "original/Reproduction/workflow/figure4/code/easyplot_py.py",
+    "original/Reproduction/workflow/historical/code/vendor/easyplot_py.py",
+    "original/Reproduction/workflow/nearterm/code/easyplot_py.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure2/Plotting/code/plot_figure2.py": [
+    "original/Reproduction/workflow/figure2/code/plot_figure2.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure3/Calculation/figure3/code/analyse_longterm_joint.py": [
+    "original/Reproduction/workflow/figure3/code/analyse_longterm_joint.py",
+    "original/Reproduction/workflow/longterm/code/analyse_longterm_joint.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure3/Calculation/longterm/code/verify_joint.py": [
+    "original/Reproduction/workflow/longterm/code/verify_joint.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure3/Calculation/nearterm/code/analyze_near_term.py": [
+    "original/Reproduction/workflow/nearterm/code/analyze_near_term.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure3/Calculation/nearterm/code/classic_nc.py": [
+    "original/Reproduction/workflow/nearterm/code/classic_nc.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure3/Calculation/nearterm/code/near_term_utils.py": [
+    "original/Reproduction/workflow/nearterm/code/near_term_utils.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure3/Calculation/nearterm/code/verify_near_term.py": [
+    "original/Reproduction/workflow/nearterm/code/verify_near_term.py"
+  ],
+  "Main/Figure3/Data.xlsx": [
+    "reference/Figure3_SourceData.xlsx"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/long_joint_draw_periods.csv.gz": [
+    "original/Reproduction/workflow/figure3/data/long_joint_draw_periods.csv.gz",
+    "figure_sources/Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/long_joint_draw_periods.csv.gz"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Plot_Inputs/Figure3_ab_four_model_points.csv": [
+    "original/Reproduction/workflow/figure3/data/Figure3_ab_four_model_points.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Plot_Inputs/a_annual_ensemble_cumulative.csv": [
+    "original/Reproduction/workflow/figure3/data/a_annual_ensemble_cumulative.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Plot_Inputs/c_model_decomposition.csv": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S3_c_model_decomposition.csv",
+    "original/Reproduction/workflow/figure3/data/c_model_decomposition.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Plot_Inputs/d_common_economies_longterm.csv": [
+    "original/Reproduction/workflow/figure3/data/d_common_economies_longterm.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Plot_Inputs/d_common_economies_nearterm.csv": [
+    "original/Reproduction/workflow/figure3/data/d_common_economies_nearterm.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Plot_Inputs/d_longterm_model_matrix_kt_year.csv": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S4_d_longterm_model_matrix_kt_year.csv",
+    "original/Reproduction/workflow/figure3/data/d_longterm_model_matrix_kt_year.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Plot_Inputs/d_nearterm_uncertainty_layers.csv": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S6_d_nearterm_uncertainty_layers.csv",
+    "original/Reproduction/workflow/figure3/data/d_nearterm_uncertainty_layers.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Plot_Inputs/d_primary_monthly_climate_path.csv": [
+    "original/Reproduction/workflow/figure3/data/d_primary_monthly_climate_path.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Plot_Inputs/joint_growth_conclusion_checks.csv": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S2_joint_growth_conclusion_checks.csv",
+    "original/Reproduction/workflow/figure3/data/joint_growth_conclusion_checks.csv"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure3/Plotting/code/build_figure3.py": [
+    "original/Reproduction/workflow/figure3/code/build_figure3.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure3/Plotting/nearterm/code/plot_near_term.py": [
+    "original/Reproduction/workflow/nearterm/code/plot_near_term.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure4/Calculation/Model/figure4/code/package_delivery.py": [
+    "original/Reproduction/workflow/figure4/code/package_delivery.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure4/Calculation/adaptation/Part4_Adaptation_Analysis_20261117/analyze_adaptation.py": [
+    "original/Reproduction/workflow/adaptation/Part4_Adaptation_Analysis_20261117/analyze_adaptation.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure4/Calculation/code/verify_v10_accounting.py": [
+    "original/Reproduction/workflow/figure4/code/verify_v10_accounting.py"
+  ],
+  "Main/Figure4/Data.xlsx": [
+    "reference/Figure4_SourceData.xlsx"
+  ],
+  "Main/Reproduction/Inputs/Main/Figure4/Data/Model/adaptation/Part3_Seasonal_El_Nino_Analysis_20261115/00_Inputs/ARTIS/ARTIS_2020_origin_consumer_edges.csv": [
+    "addendum/Reproduction/Analysis_Package/Reproduction/workflow/nearterm/inputs/local/ARTIS_2020_origin_consumer_edges.csv",
+    "original/Reproduction/workflow/adaptation/Part3_Seasonal_El_Nino_Analysis_20261115/00_Inputs/ARTIS/ARTIS_2020_origin_consumer_edges.csv",
+    "original/Reproduction/workflow/historical/source/Figure1_P3Matched_Final/source_data/ARTIS_2020_origin_consumer_edges.csv",
+    "original/Reproduction/workflow/nearterm/inputs/local/ARTIS_2020_origin_consumer_edges.csv"
+  ],
+  "Main/Reproduction/Inputs/Main/Figure4/Data/Model/adaptation/Part3_Seasonal_El_Nino_Analysis_20261115/00_Inputs/ARTIS/FAO_aquatic_animal_production_history.csv": [
+    "addendum/Reproduction/Analysis_Package/Reproduction/workflow/nearterm/inputs/local/FAO_aquatic_animal_production_history.csv",
+    "original/Reproduction/workflow/adaptation/Part3_Seasonal_El_Nino_Analysis_20261115/00_Inputs/ARTIS/FAO_aquatic_animal_production_history.csv",
+    "original/Reproduction/workflow/historical/source/Figure1_P3Matched_Final/source_data/FAO_aquatic_animal_production_history.csv",
+    "original/Reproduction/workflow/nearterm/inputs/local/FAO_aquatic_animal_production_history.csv"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure4/Plotting/code/audit_figure_collisions.py": [
+    "original/Reproduction/workflow/figure4/code/audit_figure_collisions.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure4/Plotting/code/audit_pdf_text.py": [
+    "original/Reproduction/workflow/figure4/code/audit_pdf_text.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure4/Plotting/code/build_figure4_dense.py": [
+    "original/Reproduction/workflow/figure4/code/build_figure4_dense.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure4/Plotting/code/figure4_palette.py": [
+    "original/Reproduction/workflow/figure4/code/figure4_palette.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure4/Plotting/code/validate_figure.py": [
+    "original/Reproduction/workflow/figure4/code/validate_figure.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure4/Plotting/code/verify_exports.py": [
+    "original/Reproduction/workflow/figure4/code/verify_exports.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure4/Plotting/code/verify_layout.py": [
+    "original/Reproduction/workflow/figure4/code/verify_layout.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure4/Plotting/code/verify_map_label_qa.py": [
+    "original/Reproduction/workflow/figure4/code/verify_map_label_qa.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure4/Plotting/code/verify_v11_palette.py": [
+    "original/Reproduction/workflow/figure4/code/verify_v11_palette.py"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Extended_Data_Fig_1/Plotting/Inputs/Extended_Data_Fig_1.pdf": [
+    "figure_vectors/Extended_Data_Fig_1.pdf"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Extended_Data_Fig_2/Plotting/Inputs/Extended_Data_Fig_2.pdf": [
+    "figure_vectors/Extended_Data_Fig_2.pdf"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Extended_Data_Fig_3/Data/Rank_and_Sourcing_Response_Signs.csv": [
+    "original/QA/Rank_and_Sourcing_Response_Signs.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Extended_Data_Fig_3/Plotting/Inputs/Extended_Data_Fig_3.pdf": [
+    "figure_vectors/Extended_Data_Fig_3.pdf"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Extended_Data_Fig_4/Plotting/Inputs/Extended_Data_Fig_4.pdf": [
+    "figure_vectors/Extended_Data_Fig_4.pdf"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Extended_Data_Fig_5/Plotting/Inputs/Extended_Data_Fig_5.pdf": [
+    "figure_vectors/Extended_Data_Fig_5.pdf"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Extended_Data_Fig_6/Plotting/Inputs/Extended_Data_Fig_6.pdf": [
+    "figure_vectors/Extended_Data_Fig_6.pdf"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Extended_Data_Fig_7/Data/Alternative_Supply_Weights.csv": [
+    "original/QA/Alternative_Supply_Weights.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Extended_Data_Fig_7/Plotting/Inputs/Extended_Data_Fig_7.pdf": [
+    "figure_vectors/Extended_Data_Fig_7.pdf"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_event_sensitivity/annual_event_selection_input.csv": [
+    "original/Reproduction/workflow/historical/analysis_event_sensitivity/annual_event_selection_input.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_event_sensitivity/full_sample_fit_trace.csv": [
+    "original/Reproduction/workflow/historical/analysis_event_sensitivity/full_sample_fit_trace.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_event_sensitivity/omit_1991_1993_fit_trace.csv": [
+    "original/Reproduction/workflow/historical/analysis_event_sensitivity/omit_1991_1993_fit_trace.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_event_sensitivity/omit_1996_1998_fit_trace.csv": [
+    "original/Reproduction/workflow/historical/analysis_event_sensitivity/omit_1996_1998_fit_trace.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_event_sensitivity/omit_2014_2016_fit_trace.csv": [
+    "original/Reproduction/workflow/historical/analysis_event_sensitivity/omit_2014_2016_fit_trace.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_panel_a/adjusted_exposure_bins.csv": [
+    "original/Reproduction/workflow/historical/analysis_panel_a/adjusted_exposure_bins.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_panel_a/fit_reproduction_trace.csv": [
+    "original/Reproduction/workflow/historical/analysis_panel_a/fit_reproduction_trace.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_panel_a_joint/covariance_groups_3_psd.csv": [
+    "original/Reproduction/workflow/historical/analysis_panel_a_joint/covariance_groups_3_psd.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_panel_a_joint/covariance_groups_3_raw.csv": [
+    "original/Reproduction/workflow/historical/analysis_panel_a_joint/covariance_groups_3_raw.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_panel_a_joint/covariance_groups_5_psd.csv": [
+    "original/Reproduction/workflow/historical/analysis_panel_a_joint/covariance_groups_5_psd.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_panel_a_joint/covariance_groups_5_raw.csv": [
+    "original/Reproduction/workflow/historical/analysis_panel_a_joint/covariance_groups_5_raw.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_panel_a_joint/grouping_sensitivity.csv": [
+    "original/Reproduction/workflow/historical/analysis_panel_a_joint/grouping_sensitivity.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_panel_a_joint/influence_and_design.npz": [
+    "original/Reproduction/workflow/historical/analysis_panel_a_joint/influence_and_design.npz"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_panel_a_joint/joint_covariance.csv": [
+    "original/Reproduction/workflow/historical/analysis_panel_a_joint/joint_covariance.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_panel_a_joint/joint_covariance_raw.csv": [
+    "original/Reproduction/workflow/historical/analysis_panel_a_joint/joint_covariance_raw.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_panel_a_joint/joint_intervals.csv": [
+    "original/Reproduction/workflow/historical/analysis_panel_a_joint/joint_intervals.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_ridge/omit_1991_1993_draws.csv": [
+    "original/Reproduction/workflow/historical/analysis_ridge/omit_1991_1993_draws.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_ridge/omit_1996_1998_draws.csv": [
+    "original/Reproduction/workflow/historical/analysis_ridge/omit_1996_1998_draws.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_ridge/omit_2014_2016_draws.csv": [
+    "original/Reproduction/workflow/historical/analysis_ridge/omit_2014_2016_draws.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_two_stage/annual_loss_draws.npz": [
+    "original/Reproduction/workflow/historical/analysis_two_stage/annual_loss_draws.npz"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_two_stage/resampling_design.npz": [
+    "addendum/Reproduction/Analysis_Package/Reproduction/workflow/nearterm/inputs/local/resampling_design.npz",
+    "original/Reproduction/workflow/historical/analysis_two_stage/resampling_design.npz",
+    "original/Reproduction/workflow/lags/inputs/resampling_design.npz",
+    "original/Reproduction/workflow/nearterm/inputs/local/resampling_design.npz"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/audit/cross_part_model_identity.csv": [
+    "original/Reproduction/workflow/historical/audit/cross_part_model_identity.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/audit/source_manifest.csv": [
+    "original/Reproduction/workflow/historical/audit/source_manifest.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/data/SI_paired_relative_risks.csv": [
+    "original/Reproduction/workflow/historical/data/SI_paired_relative_risks.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/source/Figure1_P3Matched_Final/source_data/country_LOWESS30_coastal_loading_point.csv": [
+    "addendum/Reproduction/Analysis_Package/Reproduction/workflow/nearterm/inputs/local/loading_point.csv",
+    "original/Reproduction/workflow/historical/source/Figure1_P3Matched_Final/source_data/country_LOWESS30_coastal_loading_point.csv",
+    "original/Reproduction/workflow/lags/inputs/country_LOWESS30_coastal_loading_point.csv",
+    "original/Reproduction/workflow/longterm/inputs/uncertainty_diagnostic/loading_point.csv",
+    "original/Reproduction/workflow/nearterm/inputs/local/loading_point.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/source/Figure1_P3Matched_Final/source_data/historical_animal_PPML_panel_LOWESS30.csv.gz": [
+    "original/Reproduction/workflow/historical/source/Figure1_P3Matched_Final/source_data/historical_animal_PPML_panel_LOWESS30.csv.gz",
+    "original/Reproduction/workflow/lags/inputs/historical_animal_PPML_panel_LOWESS30.csv.gz",
+    "original/Reproduction/workflow/nearterm/inputs/local/historical_panel.csv.gz"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/source/Figure1_P3Matched_Final/source_data/study_country_polygons.geojson": [
+    "original/Reproduction/workflow/historical/source/Figure1_P3Matched_Final/source_data/study_country_polygons.geojson"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/source/Figure1_P3Matched_Final/source_data/world_land_lowres.geojson": [
+    "original/Reproduction/workflow/historical/source/Figure1_P3Matched_Final/source_data/world_land_lowres.geojson"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/source/two_stage_inputs/existing_103_refits.csv": [
+    "original/Reproduction/workflow/historical/source/two_stage_inputs/existing_103_refits.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/source/two_stage_inputs/member_provenance.csv": [
+    "original/Reproduction/workflow/historical/source/two_stage_inputs/member_provenance.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Extended_Data/ED1a_response_shifts.csv": [
+    "original/Part1/Source_Data/csv/Extended_Data/ED1a_response_shifts.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Extended_Data/ED1b_window_support.csv": [
+    "original/Part1/Source_Data/csv/Extended_Data/ED1b_window_support.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Extended_Data/ED1c_joint_refits.csv": [
+    "original/Part1/Source_Data/csv/Extended_Data/ED1c_joint_refits.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Data/Reference/Extended_Data/ED1d_sign_stability.csv": [
+    "original/Part1/Source_Data/csv/Extended_Data/ED1d_sign_stability.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure1/Plotting/Inputs/Figure1.pdf": [
+    "figure_vectors/Figure1.pdf"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Model/figure2/source_data/name_and_iso_reference.geojson": [
+    "original/Reproduction/workflow/figure2/source_data/name_and_iso_reference.geojson",
+    "original/Reproduction/workflow/figure4/geodata/name_and_iso_reference.geojson",
+    "original/Reproduction/workflow/historical/geodata/world_countries_ne50m.geojson",
+    "original/Reproduction/workflow/longterm/inputs/name_and_iso_reference.geojson"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Model/figure2/source_data/world_countries_naturalearth_lowres.geojson": [
+    "original/Reproduction/workflow/figure2/source_data/world_countries_naturalearth_lowres.geojson"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/inference_audit/all_country_deletion_sensitivities.csv": [
+    "original/Part2/Source_Data/csv/Figure2/inference_audit/all_country_deletion_sensitivities.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/inference_audit/country_delete1_jackknife_sensitivity.csv": [
+    "original/Part2/Source_Data/csv/Figure2/inference_audit/country_delete1_jackknife_sensitivity.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/inference_audit/country_deletion_summary.csv": [
+    "original/Part2/Source_Data/csv/Figure2/inference_audit/country_deletion_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/inference_audit/independent_climate_cov_twoway.csv": [
+    "original/Part2/Source_Data/csv/Figure2/inference_audit/independent_climate_cov_twoway.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/inference_audit/independent_climate_cov_year.csv": [
+    "original/Part2/Source_Data/csv/Figure2/inference_audit/independent_climate_cov_year.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/inference_audit/primary_inference_sensitivities.csv": [
+    "original/Part2/Source_Data/csv/Figure2/inference_audit/primary_inference_sensitivities.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/inference_audit/primary_joint_test_sensitivities.csv": [
+    "original/Part2/Source_Data/csv/Figure2/inference_audit/primary_joint_test_sensitivities.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/results/all_coefficients.csv": [
+    "original/Part2/Source_Data/csv/Figure2/results/all_coefficients.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/results/chlorophyll_checks.csv": [
+    "original/Part2/Source_Data/csv/Figure2/results/chlorophyll_checks.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/results/e_response_ratios.csv": [
+    "original/Part2/Source_Data/csv/Figure2/results/e_response_ratios.csv",
+    "original/Part2/Source_Data/csv/Figure2/source_data/Figure2e_ENSO_response_ratios.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/results/fish_socio_complete_comparisons.csv": [
+    "original/Part2/Source_Data/csv/Figure2/results/fish_socio_complete_comparisons.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/results/joint_primary_cov_country.csv": [
+    "original/Part2/Source_Data/csv/Figure2/results/joint_primary_cov_country.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/results/joint_primary_cov_twoway.csv": [
+    "original/Part2/Source_Data/csv/Figure2/results/joint_primary_cov_twoway.csv",
+    "original/Reproduction/workflow/exploratory/results/joint_primary_cov_twoway.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/results/primary_five_interactions.csv": [
+    "original/Part2/Source_Data/csv/Figure2/results/primary_five_interactions.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/results/three_fish_replication.csv": [
+    "original/Part2/Source_Data/csv/Figure2/results/three_fish_replication.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/results/three_matched_animal_transfer_checks.csv": [
+    "original/Part2/Source_Data/csv/Figure2/results/three_matched_animal_transfer_checks.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/source_data/Figure2a_heat_exposure.csv": [
+    "original/Part2/Source_Data/csv/Figure2/source_data/Figure2a_heat_exposure.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/source_data/Figure2b_baseline_composition.csv": [
+    "original/Part2/Source_Data/csv/Figure2/source_data/Figure2b_baseline_composition.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/source_data/Figure2c_baseline_GDP.csv": [
+    "original/Part2/Source_Data/csv/Figure2/source_data/Figure2c_baseline_GDP.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/source_data/Figure2d_conditional_heat_slopes.csv": [
+    "original/Part2/Source_Data/csv/Figure2/source_data/Figure2d_conditional_heat_slopes.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/source_data/Figure2e_all_country_baselines.csv": [
+    "original/Part2/Source_Data/csv/Figure2/source_data/Figure2e_all_country_baselines.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/source_data/Figure2e_matched_animal_outcome_checks.csv": [
+    "original/Part2/Source_Data/csv/Figure2/source_data/Figure2e_matched_animal_outcome_checks.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/source_data/Figure2e_original_estimates_and_two_way_checks.csv": [
+    "original/Part2/Source_Data/csv/Figure2/source_data/Figure2e_original_estimates_and_two_way_checks.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/source_data/Figure2f_chlorophyll_mean_ratios.csv": [
+    "original/Part2/Source_Data/csv/Figure2/source_data/Figure2f_chlorophyll_mean_ratios.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/source_data/FigureS_chlorophyll_all_1865_observations.csv": [
+    "original/Part2/Source_Data/csv/Figure2/source_data/FigureS_chlorophyll_all_1865_observations.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/source_data/FigureS_chlorophyll_coefficients_all.csv": [
+    "original/Part2/Source_Data/csv/Figure2/source_data/FigureS_chlorophyll_coefficients_all.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/v54/Figure2_abc_matched_map_values.csv": [
+    "original/Part2/Source_Data/csv/Figure2/v54/Figure2_abc_matched_map_values.csv",
+    "original/Reproduction/workflow/figure2/source_data/Figure2_abc_matched_map_values.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/v54/accounting_reference_sensitivity.csv": [
+    "original/Part2/Source_Data/csv/Figure2/v54/accounting_reference_sensitivity.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/v54/balanced61_ShAPLEY_accounting.csv": [
+    "original/Part2/Source_Data/csv/Figure2/v54/balanced61_ShAPLEY_accounting.csv",
+    "original/Reproduction/workflow/figure2/source_data/balanced61_ShAPLEY_accounting.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/v54/coastal_temporal_validation.csv": [
+    "original/Part2/Source_Data/csv/Figure2/v54/coastal_temporal_validation.csv",
+    "original/Reproduction/workflow/figure2/source_data/coastal_temporal_validation.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/v54/event_observed_production_contrasts.csv": [
+    "original/Part2/Source_Data/csv/Figure2/v54/event_observed_production_contrasts.csv",
+    "original/Reproduction/workflow/figure2/source_data/event_observed_production_contrasts.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/v54/literature_and_data_sources.csv": [
+    "original/Part2/Source_Data/csv/Figure2/v54/literature_and_data_sources.csv",
+    "original/Reproduction/workflow/figure2/source_data/literature_and_data_sources.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/v54/local_upper_decile_summary.csv": [
+    "original/Part2/Source_Data/csv/Figure2/v54/local_upper_decile_summary.csv",
+    "original/Reproduction/workflow/figure2/source_data/local_upper_decile_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/v54/local_upper_decile_vs_central_exposure.csv": [
+    "original/Part2/Source_Data/csv/Figure2/v54/local_upper_decile_vs_central_exposure.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/v54/map_island_locators.csv": [
+    "original/Part2/Source_Data/csv/Figure2/v54/map_island_locators.csv",
+    "original/Reproduction/workflow/figure2/source_data/map_island_locators.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/v54/matched_taxon_PPML_contrasts.csv": [
+    "original/Part2/Source_Data/csv/Figure2/v54/matched_taxon_PPML_contrasts.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/v54/paired1000_component_empirical_ranges.csv": [
+    "original/Part2/Source_Data/csv/Figure2/v54/paired1000_component_empirical_ranges.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/v54/preview_b_monthly_peru.csv": [
+    "original/Part2/Source_Data/csv/Figure2/v54/preview_b_monthly_peru.csv",
+    "original/Reproduction/workflow/figure2/source_data/preview_b_monthly_peru.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/v54/standardized_size_and_timing.csv": [
+    "original/Part2/Source_Data/csv/Figure2/v54/standardized_size_and_timing.csv",
+    "original/Reproduction/workflow/figure2/source_data/standardized_size_and_timing.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/v54/taxon_output_and_fixed_beta_loss_by_country.csv": [
+    "original/Part2/Source_Data/csv/Figure2/v54/taxon_output_and_fixed_beta_loss_by_country.csv",
+    "original/Reproduction/workflow/figure2/source_data/taxon_output_and_fixed_beta_loss_by_country.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/v54/temporal_skill_pooled_block_ranges.csv": [
+    "original/Part2/Source_Data/csv/Figure2/v54/temporal_skill_pooled_block_ranges.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Data/Reference/Figure2/v54/test_period_loading_paired_contrasts.csv": [
+    "original/Part2/Source_Data/csv/Figure2/v54/test_period_loading_paired_contrasts.csv",
+    "original/Reproduction/workflow/figure2/source_data/test_period_loading_paired_contrasts.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure2/Plotting/Inputs/Figure2.pdf": [
+    "figure_vectors/Figure2.pdf"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/Figure3_ab_ensemble_summaries.csv": [
+    "original/Reproduction/workflow/figure3/data/Figure3_ab_ensemble_summaries.csv",
+    "original/Reproduction/workflow/figure3/data/ensemble_period_risks.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/Figure3_d_nearterm_tail_sensitivity.csv": [
+    "original/Reproduction/workflow/figure3/data/Figure3_d_nearterm_tail_sensitivity.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/SSP2_country_hotspot_changes.csv": [
+    "original/Reproduction/workflow/figure3/data/SSP2_country_hotspot_changes.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/SSP2_country_ranks_all_models_periods.csv": [
+    "original/Reproduction/workflow/figure3/data/SSP2_country_ranks_all_models_periods.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/SSP2_ensemble_decomposition.csv": [
+    "original/Reproduction/workflow/figure3/data/SSP2_ensemble_decomposition.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/SSP2_rank_stability.csv": [
+    "original/Reproduction/workflow/figure3/data/SSP2_rank_stability.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/a_annual_model_cumulative.csv": [
+    "original/Reproduction/workflow/figure3/data/a_annual_model_cumulative.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/b_model_waterfall_cumulative.csv": [
+    "original/Reproduction/workflow/figure3/data/b_model_waterfall_cumulative.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/c_leading_producer_summary.csv": [
+    "original/Reproduction/workflow/figure3/data/c_leading_producer_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/climate_period_exposure.csv": [
+    "original/Reproduction/workflow/figure3/data/climate_period_exposure.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/country_early_late_decomposition.csv": [
+    "original/Reproduction/workflow/figure3/data/country_early_late_decomposition.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/country_period_risks.csv": [
+    "original/Reproduction/workflow/figure3/data/country_period_risks.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/d_top8_early_late_model_points.csv": [
+    "original/Reproduction/workflow/figure3/data/d_top8_early_late_model_points.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/f_nearterm_global_and_prespecified_cases.csv": [
+    "original/Reproduction/workflow/figure3/data/f_nearterm_global_and_prespecified_cases.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/long_joint_draw_decomposition.csv.gz": [
+    "original/Reproduction/workflow/figure3/data/long_joint_draw_decomposition.csv.gz"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/map_representative_points.csv": [
+    "original/Reproduction/workflow/figure3/data/map_representative_points.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/model_annual_loss_decomposition.csv": [
+    "original/Reproduction/workflow/figure3/data/model_annual_loss_decomposition.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/model_direction_agreement.csv": [
+    "original/Reproduction/workflow/figure3/data/model_direction_agreement.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/model_early_late_changes.csv": [
+    "original/Reproduction/workflow/figure3/data/model_early_late_changes.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/model_period_risks.csv": [
+    "original/Reproduction/workflow/figure3/data/model_period_risks.csv",
+    "original/Reproduction/workflow/longterm/data/model_period_risks.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/nearterm_2027_all_static_scenarios.csv": [
+    "original/Reproduction/workflow/figure3/data/nearterm_2027_all_static_scenarios.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/nearterm_2027_primary_joint_range.csv": [
+    "original/Reproduction/workflow/figure3/data/nearterm_2027_primary_joint_range.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/nearterm_2027_primary_points.csv": [
+    "original/Reproduction/workflow/figure3/data/nearterm_2027_primary_points.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/longterm/inputs/uncertainty_diagnostic/production_baseline.csv.gz": [
+    "addendum/Reproduction/Analysis_Package/Reproduction/workflow/nearterm/inputs/local/future_baseline_2024_2029.csv.gz",
+    "original/Reproduction/workflow/longterm/inputs/uncertainty_diagnostic/production_baseline.csv.gz",
+    "original/Reproduction/workflow/nearterm/inputs/local/future_baseline_2024_2029.csv.gz"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/nearterm/inputs/Observed_Nino34_Analysis.csv": [
+    "original/Reproduction/workflow/nearterm/inputs/observed_nino34_analysis.csv",
+    "addendum/Reproduction/Analysis_Package/Reproduction/workflow/nearterm/inputs/observed_nino34_analysis.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/nearterm/inputs/local/dynamic_draws.csv": [
+    "original/Reproduction/workflow/nearterm/inputs/local/dynamic_draws.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/nearterm/inputs/local/historical_lowess_monthly.csv.gz": [
+    "addendum/Reproduction/Analysis_Package/Reproduction/workflow/nearterm/inputs/local/historical_lowess_monthly.csv.gz",
+    "original/Reproduction/workflow/nearterm/inputs/local/historical_lowess_monthly.csv.gz"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/nearterm/results/NMME_202611_raw_member_anomalies.csv": [
+    "original/Reproduction/workflow/nearterm/results/NMME_202611_raw_member_anomalies.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/nearterm/results/native_2011_2021_climate_predictions.csv": [
+    "original/Reproduction/workflow/nearterm/results/native_2011_2021_climate_predictions.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Extended_Data/ED2a_net_change_quantiles.csv": [
+    "original/Part3/Source_Data/csv/Extended_Data/ED2a_net_change_quantiles.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Extended_Data/ED2b_period_changes.csv": [
+    "original/Part3/Source_Data/csv/Extended_Data/ED2b_period_changes.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Extended_Data/ED2c_gross_gains_net_change.csv": [
+    "original/Part3/Source_Data/csv/Extended_Data/ED2c_gross_gains_net_change.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Extended_Data/ED2d_growth_sensitivity.csv": [
+    "original/Part3/Source_Data/csv/Extended_Data/ED2d_growth_sensitivity.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S1_joint_fixed_intensity_change.csv": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S1_joint_fixed_intensity_change.csv",
+    "original/Reproduction/workflow/figure3/data/joint_fixed_intensity_change.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S1_long_joint_frozen_points.csv": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S1_long_joint_frozen_points.csv",
+    "original/Reproduction/workflow/figure3/data/long_joint_frozen_points.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S1_long_joint_reference_annual_ranges.csv": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S1_long_joint_reference_annual_ranges.csv",
+    "original/Reproduction/workflow/figure3/data/long_joint_reference_annual_ranges.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S1_long_joint_summary.csv": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S1_long_joint_summary.csv",
+    "original/Reproduction/workflow/adaptation/JT/Figure3/v14/data/long_joint_summary.csv",
+    "original/Reproduction/workflow/figure3/data/long_joint_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S2_growth_decomposition_frozen_points.csv": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S2_growth_decomposition_frozen_points.csv",
+    "original/Reproduction/workflow/figure3/data/growth_decomposition_frozen_points.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S4_Figure3_c_end_century_country.csv": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S4_Figure3_c_end_century_country.csv",
+    "original/Reproduction/workflow/figure3/data/Figure3_c_end_century_country.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S4_SSP2_country_ensemble_periods.csv": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S4_SSP2_country_ensemble_periods.csv",
+    "original/Reproduction/workflow/figure3/data/SSP2_country_ensemble_periods.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S4_c_leading_producer_model_points.csv": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S4_c_leading_producer_model_points.csv",
+    "original/Reproduction/workflow/figure3/data/c_leading_producer_model_points.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S5_annual_exposure_all_scenarios.csv": [
+    "addendum/Reproduction/Source_Data/csv/Figure3/source_tables/P3-S5_annual_exposure_all_scenarios.csv",
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S5_annual_exposure_all_scenarios.csv",
+    "original/Reproduction/workflow/longterm/inputs/uncertainty_diagnostic/annual_exposure.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S5_forecast_member_weights.csv": [
+    "addendum/Reproduction/Source_Data/csv/Figure3/source_tables/P3-S5_forecast_member_weights.csv",
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S5_forecast_member_weights.csv",
+    "original/Reproduction/workflow/longterm/inputs/forecast_member_weights.csv",
+    "original/Reproduction/workflow/longterm/inputs/uncertainty_diagnostic/member_weights.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S5_monthly_forecast_tail_paths.csv.gz": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S5_monthly_forecast_tail_paths.csv.gz",
+    "original/Reproduction/workflow/longterm/inputs/monthly_forecast_tail_paths.csv.gz"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S5_seasonal_reference_bridge.csv": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S5_seasonal_reference_bridge.csv",
+    "original/Reproduction/workflow/nearterm/results/seasonal_reference_bridge.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S6_country_2027_primary.csv": [
+    "addendum/Reproduction/Source_Data/csv/Figure3/source_tables/P3-S6_country_2027_primary.csv",
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S6_country_2027_primary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S6_global_joint_empirical_ranges.csv": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S6_global_joint_empirical_ranges.csv",
+    "original/Reproduction/workflow/longterm/inputs/nearterm_joint_ranges.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S6_global_point_scenarios.csv": [
+    "addendum/Reproduction/Source_Data/csv/Figure3/source_tables/P3-S6_global_point_scenarios.csv",
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S6_global_point_scenarios.csv",
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S7_global_point_scenarios.csv",
+    "original/Reproduction/workflow/longterm/inputs/nearterm_point_scenarios.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S6_global_uncertainty_variance_shares.csv": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S6_global_uncertainty_variance_shares.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S7_production_baseline_sensitivity.csv": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S7_production_baseline_sensitivity.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S8_CFS_member_archive_skill_by_lead.csv": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S8_CFS_member_archive_skill_by_lead.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S8_native_2011_2021_climate_skill_by_lead.csv": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S8_native_2011_2021_climate_skill_by_lead.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Reference/Figure3/source_tables/P3-S8_native_2011_2021_climate_skill_overall.csv": [
+    "original/Part3/Source_Data/csv/Figure3/source_tables/P3-S8_native_2011_2021_climate_skill_overall.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Plotting/Inputs/Figure3.pdf": [
+    "figure_vectors/Figure3.pdf"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Model/adaptation/Figure4_20261116/results/07_focal_paired_draws.csv.gz": [
+    "original/Reproduction/workflow/adaptation/Figure4_20261116/results/07_focal_paired_draws.csv.gz"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Model/adaptation/JT/Figure3/v14/inputs/longterm_joint/frozen_future_core.csv.gz": [
+    "original/Reproduction/workflow/adaptation/JT/Figure3/v14/inputs/longterm_joint/frozen_future_core.csv.gz",
+    "original/Reproduction/workflow/longterm/inputs/longterm_joint/frozen_future_core.csv.gz"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Model/adaptation/JT/Figure3/v14/inputs/uncertainty_diagnostic/loading_draws.csv.gz": [
+    "addendum/Reproduction/Analysis_Package/Reproduction/workflow/nearterm/inputs/local/loading_draws.csv.gz",
+    "original/Reproduction/workflow/adaptation/JT/Figure3/v14/inputs/uncertainty_diagnostic/loading_draws.csv.gz",
+    "original/Reproduction/workflow/historical/source/two_stage_inputs/loading_draws.csv.gz",
+    "original/Reproduction/workflow/lags/inputs/loading_draws.csv.gz",
+    "original/Reproduction/workflow/longterm/inputs/uncertainty_diagnostic/loading_draws.csv.gz",
+    "original/Reproduction/workflow/nearterm/inputs/local/loading_draws.csv.gz"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Model/adaptation/Part4_Early_Warning_Analysis_20261114/outputs_rerun/01_Five_Economy_Risk_Profiles_FINAL.csv": [
+    "original/Reproduction/workflow/adaptation/Part4_Early_Warning_Analysis_20261114/outputs_rerun/01_Five_Economy_Risk_Profiles_FINAL.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Model/adaptation/Part4_Early_Warning_Analysis_20261114/outputs_rerun/07_Adaptation_Measures_Evidence.csv": [
+    "original/Reproduction/workflow/adaptation/Part4_Early_Warning_Analysis_20261114/outputs_rerun/07_Adaptation_Measures_Evidence.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Model/adaptation/Part4_Early_Warning_Analysis_20261114/outputs_rerun/21_National_Cumulative_A0_Results_by_Climate_Model.csv.gz": [
+    "original/Reproduction/workflow/adaptation/Part4_Early_Warning_Analysis_20261114/outputs_rerun/21_National_Cumulative_A0_Results_by_Climate_Model.csv.gz"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Model/adaptation/Part4_Early_Warning_Analysis_20261114/outputs_rerun/23_Projected_Consumer_ENRF_by_Climate_Model.csv": [
+    "original/Reproduction/workflow/adaptation/Part4_Early_Warning_Analysis_20261114/outputs_rerun/23_Projected_Consumer_ENRF_by_Climate_Model.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Model/figure4/geodata/country_point_fallbacks.csv": [
+    "original/Reproduction/workflow/figure4/geodata/country_point_fallbacks.csv",
+    "original/Reproduction/workflow/historical/source/Figure1_P3Matched_Final/source_data/country_point_fallbacks.csv",
+    "original/Reproduction/workflow/longterm/inputs/country_point_fallbacks.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/01_effective_reduction_model_points.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/01_effective_reduction_model_points.csv",
+    "original/Reproduction/workflow/figure4/source_data/01_effective_reduction_model_points.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/02_effective_reduction_summary.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/02_effective_reduction_summary.csv",
+    "original/Reproduction/workflow/figure4/source_data/02_effective_reduction_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/05_treatment_targeting_capacity_all_scenarios.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/05_treatment_targeting_capacity_all_scenarios.csv",
+    "original/Reproduction/workflow/figure4/source_data/05_treatment_targeting_capacity_all_scenarios.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/07_targeting_capacity_reference_summary.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/07_targeting_capacity_reference_summary.csv",
+    "original/Reproduction/workflow/figure4/source_data/07_targeting_capacity_reference_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/09_cumulative_network_edges.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/09_cumulative_network_edges.csv",
+    "original/Reproduction/workflow/figure4/source_data/09_cumulative_network_edges.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/10_corrected_cumulative_consumer_results.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/10_corrected_cumulative_consumer_results.csv",
+    "original/Reproduction/workflow/figure4/source_data/10_corrected_cumulative_consumer_results.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/12_source_adaptation_consumer_spillovers.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/12_source_adaptation_consumer_spillovers.csv",
+    "original/Reproduction/workflow/figure4/source_data/12_source_adaptation_consumer_spillovers.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/13_source_adaptation_beneficiary_summary.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/13_source_adaptation_beneficiary_summary.csv",
+    "original/Reproduction/workflow/figure4/source_data/13_source_adaptation_beneficiary_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/14_adaptation_spillover_summary.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/14_adaptation_spillover_summary.csv",
+    "original/Reproduction/workflow/figure4/source_data/14_adaptation_spillover_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/15_USA_source_conserving_supply_swaps.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/15_USA_source_conserving_supply_swaps.csv",
+    "original/Reproduction/workflow/figure4/source_data/15_USA_source_conserving_supply_swaps.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/16_supply_swap_distributional_changes.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/16_supply_swap_distributional_changes.csv",
+    "original/Reproduction/workflow/figure4/source_data/16_supply_swap_distributional_changes.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/20_targeting_capacity_reset_sensitivity.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/20_targeting_capacity_reset_sensitivity.csv",
+    "original/Reproduction/workflow/figure4/source_data/20_targeting_capacity_reset_sensitivity.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/21_exact_production_supply_combination.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/21_exact_production_supply_combination.csv",
+    "original/Reproduction/workflow/figure4/source_data/21_exact_production_supply_combination.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/SI5_outcome_summary.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/SI5_outcome_summary.csv",
+    "original/Reproduction/workflow/figure4/source_data/SI5_outcome_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/map_point_destinations.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/map_point_destinations.csv",
+    "original/Reproduction/workflow/figure4/source_data/map_point_destinations.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_b_impact_summary.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_b_impact_summary.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_b_impact_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_b_policy_destination_matrix.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_b_policy_destination_matrix.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_b_policy_destination_matrix.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_b_targeting_summary.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_b_targeting_summary.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_b_targeting_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_c_combination_terms.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_c_combination_terms.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_c_combination_terms.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_c_response_matrix.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_c_response_matrix.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_c_response_matrix.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_d_US_sign_intervals.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_d_US_sign_intervals.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_d_US_sign_intervals.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_d_avoided_share_model_points.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_d_avoided_share_model_points.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_d_avoided_share_model_points.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_d_combined_draws.csv.gz": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_d_combined_draws.csv.gz",
+    "original/Reproduction/workflow/figure4/source_data/panel_d_combined_draws.csv.gz"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_d_empirical_histograms.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_d_empirical_histograms.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_d_empirical_histograms.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_d_integrated_scenarios.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_d_integrated_scenarios.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_d_integrated_scenarios.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_d_production_baselines.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_d_production_baselines.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_d_production_baselines.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_d_sensitivity_summary.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_d_sensitivity_summary.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_d_sensitivity_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_d_transmission_model_points.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_d_transmission_model_points.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_d_transmission_model_points.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_d_transmission_summary.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_d_transmission_summary.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_d_transmission_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_e_ECDF_summary.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_e_ECDF_summary.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_e_ECDF_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_e_US_empirical_box_summary.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_e_US_empirical_box_summary.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_e_US_empirical_box_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_e_capacity_model_points.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_e_capacity_model_points.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_e_capacity_model_points.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_e_capacity_summary.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_e_capacity_summary.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_e_capacity_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_e_exact_ECDF_knots.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_e_exact_ECDF_knots.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_e_exact_ECDF_knots.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_e_five_year_reset_points.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_e_five_year_reset_points.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_e_five_year_reset_points.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_e_mapped_accounting_model_points.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_e_mapped_accounting_model_points.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_e_mapped_accounting_model_points.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_e_mapped_accounting_summary.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_e_mapped_accounting_summary.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_e_mapped_accounting_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_f_combination_model_points.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_f_combination_model_points.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_f_combination_model_points.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Data/Reference/Figure4/source_data/panel_map_all_consumers.csv": [
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_map_all_consumers.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_map_all_consumers.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure4/Plotting/Inputs/Figure4.pdf": [
+    "figure_vectors/Figure4.pdf"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Data/Model/exploratory/data/fish_panel_archived.dta": [
+    "original/Reproduction/workflow/exploratory/data/fish_panel_archived.dta",
+    "original/Reproduction/workflow/national_inputs/JT/Figure2/ncc_submission_v52/data/fish_panel_archived.dta"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Data/Model/exploratory/results/chl_archive_native_100_cov.csv": [
+    "original/Reproduction/workflow/exploratory/results/chl_archive_native_100_cov.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Data/Model/exploratory/results/chl_archive_native_100_sample.csv": [
+    "original/Reproduction/workflow/exploratory/results/chl_archive_native_100_sample.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Data/Model/exploratory/results/chl_archive_native_50_cov.csv": [
+    "original/Reproduction/workflow/exploratory/results/chl_archive_native_50_cov.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Data/Model/exploratory/results/chl_archive_native_50_sample.csv": [
+    "original/Reproduction/workflow/exploratory/results/chl_archive_native_50_sample.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Data/Model/exploratory/results/chl_socio_common_countries_100_cov.csv": [
+    "original/Reproduction/workflow/exploratory/results/chl_socio_common_countries_100_cov.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Data/Model/exploratory/results/chl_socio_common_countries_100_sample.csv": [
+    "original/Reproduction/workflow/exploratory/results/chl_socio_common_countries_100_sample.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Data/Model/exploratory/results/chl_socio_common_countries_50_cov.csv": [
+    "original/Reproduction/workflow/exploratory/results/chl_socio_common_countries_50_cov.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Data/Model/exploratory/results/chl_socio_common_countries_50_sample.csv": [
+    "original/Reproduction/workflow/exploratory/results/chl_socio_common_countries_50_sample.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Data/Model/lags/inputs/DISTRIBUTED_LAG_FULL_COVARIANCE_SUMMARY_20261104.csv": [
+    "original/Reproduction/workflow/lags/inputs/DISTRIBUTED_LAG_FULL_COVARIANCE_SUMMARY_20261104.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Data/Model/lags/inputs/NOAA_LOWESS30_annual.csv": [
+    "addendum/Reproduction/Analysis_Package/Reproduction/workflow/nearterm/inputs/local/current_annual_exposure.csv",
+    "original/Reproduction/workflow/lags/inputs/NOAA_LOWESS30_annual.csv",
+    "original/Reproduction/workflow/nearterm/inputs/local/current_annual_exposure.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Data/Model/lags/inputs/nonlinearity_lag_placebo_results.csv": [
+    "original/Reproduction/workflow/lags/inputs/nonlinearity_lag_placebo_results.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Data/Model/national_inputs/JT/Figure2/loss_drivers_20261118/data/matched_analysis_panel.csv": [
+    "original/Reproduction/workflow/national_inputs/JT/Figure2/loss_drivers_20261118/data/matched_analysis_panel.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Data/Model/national_inputs/Marine_Animal_Production_By_Species.csv": [
+    "original/Reproduction/workflow/national_inputs/JT/Figure2/broader_evidence_20261119/inputs/marine_animal_production_by_species.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Adaptation/adaptation_table20_capacity.csv": [
+    "original/Manuscript/Supplementary_Data_1/Adaptation/adaptation_table20_capacity.csv",
+    "original/Part4/Source_Data/csv/Figure4/source_data/panel_d_country_capacity_intervals.csv",
+    "original/Reproduction/workflow/figure4/source_data/panel_d_country_capacity_intervals.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Adaptation/adaptation_table21_accounting.csv": [
+    "original/Manuscript/Supplementary_Data_1/Adaptation/adaptation_table21_accounting.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Adaptation/adaptation_table22_joint_sensitivity.csv": [
+    "original/Manuscript/Supplementary_Data_1/Adaptation/adaptation_table22_joint_sensitivity.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Adaptation/adaptation_table23_source_mass_and_guard.csv": [
+    "original/Manuscript/Supplementary_Data_1/Adaptation/adaptation_table23_source_mass_and_guard.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Adaptation/five_country_current_baselines.csv": [
+    "original/Manuscript/Supplementary_Data_1/Adaptation/five_country_current_baselines.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Exploratory_families/Selected_Model_Python_Crosschecks.csv": [
+    "original/Manuscript/Supplementary_Data_1/Exploratory_families/Selected_Model_Python_Crosschecks.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Exploratory_families/WDI_206_Indicator_Screen.csv": [
+    "original/Manuscript/Supplementary_Data_1/Exploratory_families/WDI_206_Indicator_Screen.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Exploratory_families/WDI_98_Indicator_Sensitivity.csv": [
+    "original/Manuscript/Supplementary_Data_1/Exploratory_families/WDI_98_Indicator_Sensitivity.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Exploratory_families/WGI_Joint_Model.csv": [
+    "original/Manuscript/Supplementary_Data_1/Exploratory_families/WGI_Joint_Model.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Exploratory_families/WGI_NDGAIN_32_Primary_Tests.csv": [
+    "original/Manuscript/Supplementary_Data_1/Exploratory_families/WGI_NDGAIN_32_Primary_Tests.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Exploratory_families/archived_804_review.csv": [
+    "original/Manuscript/Supplementary_Data_1/Exploratory_families/archived_804_review.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Exploratory_families/country_mechanism_candidates.csv": [
+    "original/Manuscript/Supplementary_Data_1/Exploratory_families/country_mechanism_candidates.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Exploratory_families/outcome_scope_audit.csv": [
+    "original/Manuscript/Supplementary_Data_1/Exploratory_families/outcome_scope_audit.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table01.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table01.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table02.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table02.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table03.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table03.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table04.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table04.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table05.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table05.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table06.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table06.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table07.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table07.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table08.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table08.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table09.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table09.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table10.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table10.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table11.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table11.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table12.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table12.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table13.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table13.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table14.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table14.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table15.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table15.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table16.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table16.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table17.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table17.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table18_a.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table18_a.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table18_b.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table18_b.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table19.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table19.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table20.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table20.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table21.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table21.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table22_a.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table22_a.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table22_b.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table22_b.csv"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Shared_Data/Data/Tables/Table23.csv": [
+    "original/Manuscript/Supplementary_Data_1/Table23.csv"
+  ],
+  "Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_two_stage/paired_parameter_risk_draws.npz": [
+    "original/Reproduction/workflow/historical/analysis_two_stage/paired_parameter_risk_draws.npz"
+  ],
+  "Main/Reproduction/Inputs/Main/Figure1/Data/Model/historical/analysis_panel_a/country_year_adjusted_data.csv.gz": [
+    "addendum/Reproduction/Analysis_Package/Reproduction/workflow/historical/analysis_panel_a/country_year_adjusted_data.csv.gz",
+    "original/Reproduction/workflow/historical/analysis_panel_a/country_year_adjusted_data.csv.gz",
+    "original/Reproduction/workflow/lags/inputs/static_fitted_panel.csv.gz"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Plotting/apply_publication_style.py": [
+    "figure_sources/Main/Reproduction/Plotting/apply_publication_style.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Plotting/render_current_si.cjs": [
+    "figure_sources/Main/Reproduction/Plotting/render_current_si.cjs"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Plotting/render_native_si.py": [
+    "figure_sources/Main/Reproduction/Plotting/render_native_si.py"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/Main/Figure2/Plotting/shared_blue_scale.py": [
+    "figure_sources/Main/Reproduction/Inputs/Main/Figure2/Plotting/shared_blue_scale.py"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/long_joint_summary.csv": [
+    "figure_sources/Main/Reproduction/Inputs/Main/Figure3/Data/Model/figure3/data/long_joint_summary.csv"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/SI/Part1/Plotting/Supplementary_Fig_01.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part1/Plotting/Supplementary_Fig_01.svg"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/SI/Part1/Plotting/Supplementary_Fig_02.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part1/Plotting/Supplementary_Fig_02.svg"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/SI/Part1/Plotting/Supplementary_Fig_03.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part1/Plotting/Supplementary_Fig_03.svg"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/SI/Part1/Plotting/Supplementary_Fig_04.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part1/Plotting/Supplementary_Fig_04.svg"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/SI/Part1/Plotting/Supplementary_Fig_05.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part1/Plotting/Supplementary_Fig_05.svg"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/SI/Part1/Plotting/Supplementary_Fig_06.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part1/Plotting/Supplementary_Fig_06.svg"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/SI/Part1/Plotting/Supplementary_Fig_07.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part1/Plotting/Supplementary_Fig_07.svg"
+  ],
+  "Main/Reproduction/Shared_Data_1.zip!Main/Reproduction/Inputs/SI/Part1/Plotting/Supplementary_Fig_08.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part1/Plotting/Supplementary_Fig_08.svg"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Plotting/Supplementary_Fig_09.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part2/Plotting/Supplementary_Fig_09.svg"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Plotting/Supplementary_Fig_10.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part2/Plotting/Supplementary_Fig_10.svg"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Plotting/Supplementary_Fig_11.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part2/Plotting/Supplementary_Fig_11.svg"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Plotting/Supplementary_Fig_26.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part2/Plotting/Supplementary_Fig_26.svg"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part2/Plotting/Supplementary_Fig_27.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part2/Plotting/Supplementary_Fig_27.svg"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_12.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_12.svg"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_13.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_13.svg"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_14.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_14.svg"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_15.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_15.svg"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_16.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_16.svg"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_17.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_17.svg"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_18.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_18.svg"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_19.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_19.svg"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_20.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_20.svg"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_21.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_21.svg"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_22.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part3/Plotting/Supplementary_Fig_22.svg"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part4/Plotting/Supplementary_Fig_23.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part4/Plotting/Supplementary_Fig_23.svg"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part4/Plotting/Supplementary_Fig_24.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part4/Plotting/Supplementary_Fig_24.svg"
+  ],
+  "Main/Reproduction/Shared_Data_2.zip!Main/Reproduction/Inputs/SI/Part4/Plotting/Supplementary_Fig_25.svg": [
+    "figure_sources/Main/Reproduction/Inputs/SI/Part4/Plotting/Supplementary_Fig_25.svg"
+  ],
+  "Main/Reproduction/Analysis_Code.zip!Main/Reproduction/Inputs/SI/Part1/Calculation/fit_window_sensitivity.py": [
+    "addendum/annual_exposure_window/fit_window_sensitivity.py"
+  ],
+  "Main/Reproduction/Data/Provenance/Growth_Baselines.zip!archived_production_growth_baselines.csv": [
+    "addendum/Provenance/archived_production_growth_baselines.csv",
+    "original/Provenance/archived_production_growth_baselines.csv"
+  ],
+  "Main/Reproduction/Inputs/SI/Part3/Data/Matched_Risk/Supplementary_Data_2_full_csv.zip": [
+    "addendum/Reproduction/Source_Data/Supplementary_Data_2_full_csv.zip"
+  ]
+}

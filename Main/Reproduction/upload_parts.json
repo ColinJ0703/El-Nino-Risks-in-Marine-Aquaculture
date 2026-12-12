@@ -1,0 +1,114 @@
+{
+  "Main/Reproduction/Shared_Data_1.zip": {
+    "sha256": "20d0329a244916162a893559e40ec6a2e38764f1e366ffdc204f042484cd0df5",
+    "parts": [
+      [
+        "Main/Reproduction/Shared_Data_1_Part_1.zip",
+        "Shared_Data_1.zip.part01"
+      ],
+      [
+        "Main/Reproduction/Shared_Data_1_Part_2.zip",
+        "Shared_Data_1.zip.part02"
+      ]
+    ]
+  },
+  "SI/Tables/Supplementary_Data_2_full_csv_updated.zip": {
+    "zip": "SI/Tables/Supplementary_Data_2.zip",
+    "members": [
+      "01_Holdout_Evaluation/annual_warm_excess.csv",
+      "01_Holdout_Evaluation/country_predictions.csv",
+      "01_Holdout_Evaluation/country_year_sample_audit.csv",
+      "01_Holdout_Evaluation/fao_flags.csv",
+      "01_Holdout_Evaluation/fao_marine_animal_source_rows.csv.gz",
+      "01_Holdout_Evaluation/focal_countries.csv",
+      "01_Holdout_Evaluation/monthly_climate_bridge.csv",
+      "01_Holdout_Evaluation/paired_score_draws.csv.gz",
+      "01_Holdout_Evaluation/score_by_year.csv",
+      "01_Holdout_Evaluation/scores_and_paired_uncertainty.csv",
+      "02_Event_Comparison_and_Extrapolation/country_event_results.csv",
+      "02_Event_Comparison_and_Extrapolation/extrapolation_capping_results.csv",
+      "02_Event_Comparison_and_Extrapolation/forecast_member_results.csv",
+      "02_Event_Comparison_and_Extrapolation/global_draws.csv.gz",
+      "02_Event_Comparison_and_Extrapolation/global_event_results.csv",
+      "02_Event_Comparison_and_Extrapolation/paired_exceedance_probabilities.csv",
+      "03_2027_Supply_Network_Risk/archived_producer_table_reused.csv",
+      "03_2027_Supply_Network_Risk/consumer_2027_all.csv",
+      "03_2027_Supply_Network_Risk/edge_risk_2027_all.csv",
+      "03_2027_Supply_Network_Risk/focal_foreign_edges.csv",
+      "03_2027_Supply_Network_Risk/network_totals.csv",
+      "03_2027_Supply_Network_Risk/paired_producer_consumer_geography.csv",
+      "03_2027_Supply_Network_Risk/producer_2027_all.csv",
+      "03_2027_Supply_Network_Risk/top_foreign_edges_eligible.csv",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/climate_member_statistics.csv",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/coverage_by_destination.csv",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/coverage_by_origin.csv",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/coverage_denominators.csv",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/direct_edge_crosschecks.csv",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/joint_draw_statistics.csv.gz",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/paired_overlap_shift.csv",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/spearman_summary.csv",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/top5_overlap_summary.csv",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/top5_point_membership.csv",
+      "README.txt",
+      "04_Matched_Risk_Scales/spearman_matched_scales.csv",
+      "04_Matched_Risk_Scales/top5_overlap_matched_scales.csv",
+      "04_Matched_Risk_Scales/point_top5_membership.csv",
+      "04_Matched_Risk_Scales/same_60_inputs_and_point_risks.csv",
+      "04_Matched_Risk_Scales/climate_draw_statistics.csv",
+      "04_Matched_Risk_Scales/joint_draw_statistics.csv.gz",
+      "04_Matched_Risk_Scales/QA.json",
+      "04_Matched_Risk_Scales/README.txt"
+    ],
+    "xz_csv": {
+      "04_Matched_Risk_Scales/joint_draw_statistics.csv.gz": "20a7f0f8e0567a57f762e8057797d559a16eba3d3abdf9297c25f1bafc85f7a8",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/joint_draw_statistics.csv.gz": "8672abccfbe8af2f84b057a52d11b43d8603e9071dd92615e7ca4e89d8df6f55"
+    },
+    "literal_members": {}
+  },
+  "Main/Reproduction/Inputs/SI/Part3/Data/Matched_Risk/Supplementary_Data_2_full_csv.zip": {
+    "zip": "SI/Tables/Supplementary_Data_2.zip",
+    "members": [
+      "01_Holdout_Evaluation/annual_warm_excess.csv",
+      "01_Holdout_Evaluation/country_predictions.csv",
+      "01_Holdout_Evaluation/country_year_sample_audit.csv",
+      "01_Holdout_Evaluation/fao_flags.csv",
+      "01_Holdout_Evaluation/fao_marine_animal_source_rows.csv.gz",
+      "01_Holdout_Evaluation/focal_countries.csv",
+      "01_Holdout_Evaluation/monthly_climate_bridge.csv",
+      "01_Holdout_Evaluation/paired_score_draws.csv.gz",
+      "01_Holdout_Evaluation/score_by_year.csv",
+      "01_Holdout_Evaluation/scores_and_paired_uncertainty.csv",
+      "02_Event_Comparison_and_Extrapolation/country_event_results.csv",
+      "02_Event_Comparison_and_Extrapolation/extrapolation_capping_results.csv",
+      "02_Event_Comparison_and_Extrapolation/forecast_member_results.csv",
+      "02_Event_Comparison_and_Extrapolation/global_draws.csv.gz",
+      "02_Event_Comparison_and_Extrapolation/global_event_results.csv",
+      "02_Event_Comparison_and_Extrapolation/paired_exceedance_probabilities.csv",
+      "03_2027_Supply_Network_Risk/archived_producer_table_reused.csv",
+      "03_2027_Supply_Network_Risk/consumer_2027_all.csv",
+      "03_2027_Supply_Network_Risk/edge_risk_2027_all.csv",
+      "03_2027_Supply_Network_Risk/focal_foreign_edges.csv",
+      "03_2027_Supply_Network_Risk/network_totals.csv",
+      "03_2027_Supply_Network_Risk/paired_producer_consumer_geography.csv",
+      "03_2027_Supply_Network_Risk/producer_2027_all.csv",
+      "03_2027_Supply_Network_Risk/top_foreign_edges_eligible.csv",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/climate_member_statistics.csv",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/coverage_by_destination.csv",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/coverage_by_origin.csv",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/coverage_denominators.csv",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/direct_edge_crosschecks.csv",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/joint_draw_statistics.csv.gz",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/paired_overlap_shift.csv",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/spearman_summary.csv",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/top5_overlap_summary.csv",
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/top5_point_membership.csv",
+      "README.txt"
+    ],
+    "xz_csv": {
+      "Task3_Spatial_Mismatch_and_Coverage_20261127/joint_draw_statistics.csv.gz": "8672abccfbe8af2f84b057a52d11b43d8603e9071dd92615e7ca4e89d8df6f55"
+    },
+    "literal_members": {
+      "README.txt": "U3VwcGxlbWVudGFyeSBEYXRhIDIg4oCUIGNvbXBsZXRlIG51bWVyaWNhbCB0YWJsZXMKRWFjaCBmb2xkZXIgY29ycmVzcG9uZHMgdG8gYSBzdXBwbGVtZW50YXJ5IGFuYWx5c2lzLiBDb21wcmVzc2VkIENTViBmaWxlcyByZXRhaW4gdGhlIG9yaWdpbmFsIHJvd3MuCjAxX0hvbGRvdXRfRXZhbHVhdGlvbjogTm90ZSA3IGFuZCBUYWJsZSAyNCwgaW5jbHVkaW5nIGFsbCBwcmVkaWN0aW9uIHNjb3JlcyBhbmQgdGhlIHBhaXJlZCBzY29yZSBkcmF3cy4KMDJfRXZlbnRfQ29tcGFyaXNvbl9hbmRfRXh0cmFwb2xhdGlvbjogTm90ZSA4IGFuZCBUYWJsZXMgMjXigJMyNiwgaW5jbHVkaW5nIGFsbCBlY29ub215LCBtZW1iZXIgYW5kIGpvaW50IHN1bW1hcmllcy4KMDNfMjAyN19TdXBwbHlfTmV0d29ya19SaXNrOiBOb3RlIDkgYW5kIFRhYmxlcyAyN+KAkzMxIHByb2R1Y2VyLCBkZXN0aW5hdGlvbiBhbmQgZnVsbCByZXRhaW5lZC1lZGdlIHJlc3VsdHMuClRhc2szX1NwYXRpYWxfTWlzbWF0Y2hfYW5kX0NvdmVyYWdlXzIwMjYxMTI3OiBwYWlyZWQgY29ycmVsYXRpb25zLCBvdmVybGFwcywgY292ZXJhZ2UgYW5kIGpvaW50IGRyYXdzLgpTb3VyY2UgcHJvcG9ydGlvbnMgYW5kIHdlaWdodHMgYXJlIGZyYWN0aW9ucyB1bmxlc3MgdGhlIGhlYWRpbmcgaW5jbHVkZXMgcGN0IG9yIHBlcmNlbnQuCk1pc3NpbmcgdmFsdWVzIGluZGljYXRlIHRoYXQgYSBxdWFudGl0eSBpcyB1bnJlcG9ydGVkIG9yIHVuZGVmaW5lZCBmb3IgdGhhdCByb3csIGFjY29yZGluZyB0byB0aGUgY29sdW1uLgo="
+    }
+  }
+}

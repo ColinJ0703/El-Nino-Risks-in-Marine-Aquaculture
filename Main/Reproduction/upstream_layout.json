@@ -1,0 +1,919 @@
+{
+  "ARTIS/consumption.zip": {
+    "sha256": "aa7fad395d4b08f92cf379877cd800ec45150aaa2d212b9b12e16fd4438def70",
+    "paths": [
+      "addendum/Reproduction/Original_Inputs/ARTIS_Trade_and_Supply_Inputs/consumption.zip"
+    ]
+  },
+  "FAO/Aquaculture_2026.1.0 (5).zip": {
+    "sha256": "143cc510e6132a87aabf6f387833b9e2808e0377efb58207972483b486276271",
+    "paths": [
+      "addendum/Reproduction/Original_Inputs/FAO_Aquaculture_Inputs/Aquaculture_2026.1.0 (5).zip",
+      "original/Reproduction/workflow/national_inputs/FAO_Data/Aquaculture_2026.1.0 (5).zip"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.198211.Nino34.fcst.nc": {
+    "sha256": "06ede35ad4c5e1fa03583fa83ed54db4024deb46660f8218b0a65529c6fa2263",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.198211.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.198311.Nino34.fcst.nc": {
+    "sha256": "770e8aa1e5732b553e0d79d70a84d84f2071739bcbd77bf54671ace88bb0da13",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.198311.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.198411.Nino34.fcst.nc": {
+    "sha256": "6e668d1e3a385dc9e0fc6bb306ea1f67e3569340d0bda6249a882c33068aed67",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.198411.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.198511.Nino34.fcst.nc": {
+    "sha256": "59afa8c63b5e1f523ba92245a76a2ae07d7f3886f86bdad8acb0ba3b8912aeba",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.198511.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.198611.Nino34.fcst.nc": {
+    "sha256": "db29e308aa8acec92ee558b6557ab2fbdb9b4eb60ed8195eb6b8a21b9cb69fb3",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.198611.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.198711.Nino34.fcst.nc": {
+    "sha256": "f31c5c3ec8e2a85c8c743a807b73c070f9a5c6709004de303b8fe3188352ab4b",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.198711.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.198811.Nino34.fcst.nc": {
+    "sha256": "3233578befe473a822795a314e9cdd2a359d6ac18ebbdaa0d4758fc87b2b5e82",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.198811.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.198911.Nino34.fcst.nc": {
+    "sha256": "f495ffb9e8d6817a7cdde4cb08d8510ba3dd7e9e8fdcdfdf1a5f1851098b2277",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.198911.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.199011.Nino34.fcst.nc": {
+    "sha256": "7ed77fc5851540276f10b859eff9539f0492111a162a717aa0ed4a3f9ce6124e",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.199011.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.199111.Nino34.fcst.nc": {
+    "sha256": "a398c5d50349543a802115fc814fef423b187feff433de51748f452956efcb86",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.199111.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.199211.Nino34.fcst.nc": {
+    "sha256": "d14dfddbcfde5446deed822c732f3913ab7ca047481044febb7a8b2d0a6f1c25",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.199211.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.199311.Nino34.fcst.nc": {
+    "sha256": "3613b00ef65fa9206b4e17d480a02aa17c3f65d886c4dead74ed683d590efdf7",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.199311.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.199411.Nino34.fcst.nc": {
+    "sha256": "17c48e01700e06e5c4f319a32db8910eb8547fcf206a95168b2472613ed100dd",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.199411.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.199511.Nino34.fcst.nc": {
+    "sha256": "0372bb5fc3c7295c9a9797830f882cda966986f28ba0a623bb3bec2e3e85e5d3",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.199511.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.199611.Nino34.fcst.nc": {
+    "sha256": "a090bf8d09c1ed5af1021c092b3975d980685d417000699e7a3334e8b2420c0e",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.199611.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.199711.Nino34.fcst.nc": {
+    "sha256": "cb6473ac71b87ac9df1d4875d05fac5a94d66787f9217f3f08e2cdfe325bc0d8",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.199711.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.199811.Nino34.fcst.nc": {
+    "sha256": "14ad1c203a6992c0d5f481074d88c99dec7f3773be719870ec9125104e0e0b32",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.199811.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.199911.Nino34.fcst.nc": {
+    "sha256": "2deacb34eff657bc0c3c2f9ab09a0b9b6d853ee6b6a0260043b03ad042efbf31",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.199911.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.200011.Nino34.fcst.nc": {
+    "sha256": "70f5b1b45c2b5ad44cb4678b598c79f49ad3a1f745588e63d06f657d28776940",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.200011.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.200111.Nino34.fcst.nc": {
+    "sha256": "13502dc0c8881f1466ed0b8bd5488b454db2fde28dbfd132f8c7808422f27477",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.200111.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.200211.Nino34.fcst.nc": {
+    "sha256": "c4ee724b2e7781fc13c885f57352dc41f5c3cb19c7159632ca517ee516abd5c8",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.200211.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.200311.Nino34.fcst.nc": {
+    "sha256": "fd6a793b98925e3dc13bd1031456b29a63db30026a9f482f38e994ce2f81fd1c",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.200311.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.200411.Nino34.fcst.nc": {
+    "sha256": "dd26713978a5ad54c5170b232dacc1b0f721a3ae6e16bb1b5dcf5f51bbb5e8ef",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.200411.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.200511.Nino34.fcst.nc": {
+    "sha256": "dbabe698a1b3e11d515d81d541bbb7275e72ffbb3de43348f3265adf4e71d4ae",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.200511.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.200611.Nino34.fcst.nc": {
+    "sha256": "758be69e69b5013a2dba7caa68882da621beb3804d72f29e6b6de1b9b2c5d846",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.200611.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.200711.Nino34.fcst.nc": {
+    "sha256": "46b1ce4f2818e215d7f3b0c8381fdd842d0f6a6b3e09becf1bcb1cb7379054ca",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.200711.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.200811.Nino34.fcst.nc": {
+    "sha256": "7eac2ce6a9795994f40ba1012c89eb0f80622ab646193d00bc1f23dad48b4331",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.200811.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.200911.Nino34.fcst.nc": {
+    "sha256": "fa63cd0d5e54b6ea26f5996b2c368a70ad1e389d2f658103ba4185344fc6954e",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.200911.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.201011.Nino34.fcst.nc": {
+    "sha256": "26f6aefd41359dec801b383c5cbcdd28fc2a31620f71adaf576a6813ba49a0b4",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.201011.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.201111.Nino34.fcst.nc": {
+    "sha256": "2016fc30c683638212a3c734ea7c26506bc99f08576f423348832bbd76eb99e4",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.201111.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.201211.Nino34.fcst.nc": {
+    "sha256": "da5f60c7ba4fed7bb5b54afa07cd0d7f30add34baab75fc00db0d08a0448b21d",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.201211.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.201311.Nino34.fcst.nc": {
+    "sha256": "ee4e1eea83546c112dd8ac7dfd6b0743eeffca59fa38c0c6dcce003474bf1e25",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.201311.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.201411.Nino34.fcst.nc": {
+    "sha256": "26743baeb654f8694007e2bbc2fa4e9492ec7f749d5ffe304275d83a3ed71bcd",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.201411.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.201511.Nino34.fcst.nc": {
+    "sha256": "76113d5d72435326e4d71eebe6b99e799b29e9d9ce266116187abbde429de40e",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.201511.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.201611.Nino34.fcst.nc": {
+    "sha256": "ff1748a03c70490016349f6fde5d19fccfa162a90ded214c51517770ce24c883",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.201611.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.201711.Nino34.fcst.nc": {
+    "sha256": "5378b51b8bde4bd8c7d0635eab02473449082c5c68c21eadd4ab5c6521a8e62d",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.201711.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.201811.Nino34.fcst.nc": {
+    "sha256": "a505c0f000051b391210c244101807a12ba2297786087aad714e43f26c271c30",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.201811.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.201911.Nino34.fcst.nc": {
+    "sha256": "9232686afd9c958ead3aeb616fd2d136be115cbc5ee93336da6db157739e7e2d",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.201911.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.202011.Nino34.fcst.nc": {
+    "sha256": "b28c9a6dd67ebc8519ee9901a784bef0422c08e6ce19ac1ed83ea214b5f1a70d",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.202011.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/CFSv2.tmpsfc.202111.Nino34.fcst.nc": {
+    "sha256": "4b98d7881cb8e25aabab0a1fd05f8940be32603d57748b606085e0f4e4e2da09",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/CFSv2.tmpsfc.202111.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.198211.Nino34.fcst.nc": {
+    "sha256": "6763e233f9c677514e14acf9fd461cc9b317e8c5fe5ad07e812bf9cac902c034",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.198211.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.198311.Nino34.fcst.nc": {
+    "sha256": "4f8e23261c31e198705f0a4d5e3f6340aab8adcc61511d6f99ec4c34ac8a48da",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.198311.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.198411.Nino34.fcst.nc": {
+    "sha256": "7c3992a710f8ca413c7783122c567b067b2125de793f05b56181a60d72028abf",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.198411.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.198511.Nino34.fcst.nc": {
+    "sha256": "501542aa33ba78efeb9665377a3136666a210c5f83e4b82ddc0d0a7085029e06",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.198511.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.198611.Nino34.fcst.nc": {
+    "sha256": "2263b2cb8df54a08e8532ad433316f54664bfc3ae56c552b838eca2acbaec224",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.198611.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.198711.Nino34.fcst.nc": {
+    "sha256": "e091f9c70f144a3de179857bdb1bda61393663731cf2b16801d48427e887a92e",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.198711.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.198811.Nino34.fcst.nc": {
+    "sha256": "18679c7eff6aa97ff0f26c4a47619c86de96aca17ed5e9a065ae8eec9f311a76",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.198811.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.198911.Nino34.fcst.nc": {
+    "sha256": "99878472741fe474a3a673b23d0a6bbc1d355fb4f5f45880687339065022d7f9",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.198911.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.199011.Nino34.fcst.nc": {
+    "sha256": "ab356e27b2cf69694282fee51544c170afacda764325f490cb222a8e9cf3fecf",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.199011.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.199111.Nino34.fcst.nc": {
+    "sha256": "55e18bb37a2e7e6375ddc1b96bab6b81db4c74af47038f69ea3f73180f7a26e2",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.199111.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.199211.Nino34.fcst.nc": {
+    "sha256": "1a36f4e5b81c23c10afc65d515002084094f44a62daed1cde558e158f6169561",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.199211.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.199311.Nino34.fcst.nc": {
+    "sha256": "54a2e67d0f6a15826e2ab9241ec5de02c11643f8b15ff3f157e1ab0c27ed38a9",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.199311.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.199411.Nino34.fcst.nc": {
+    "sha256": "460f64fe9599f48d24a1d3f76ddccf818073cfcda6855941c5d2669f3bb11c60",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.199411.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.199511.Nino34.fcst.nc": {
+    "sha256": "76cd05a5106623a1fcf29ab2bcaab47721e24793ccbaec4e9a6a665a91a1ac47",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.199511.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.199611.Nino34.fcst.nc": {
+    "sha256": "15d40e2b4b40bf457ba81b141e0e044a12ee5bb3dcf90f46f1913405285fd715",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.199611.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.199711.Nino34.fcst.nc": {
+    "sha256": "f0d305a2454b445741338e12f2ea232e9dcdc3c24aa6c6737ed949df87e3d754",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.199711.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.199811.Nino34.fcst.nc": {
+    "sha256": "7d396e93eff4dc4efd875f3305bdb9a91ac7df0fd83a499bae43fd38fd361b82",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.199811.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.199911.Nino34.fcst.nc": {
+    "sha256": "0519c5858a2cf39941a65cd37c5b963b0a17fa0a05f2e81564f12c358b5d57fe",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.199911.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.200011.Nino34.fcst.nc": {
+    "sha256": "6dbb5d9d6616da5991bac63bc51d74c4178fe25b24d0d936700e02c95fc34025",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.200011.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.200111.Nino34.fcst.nc": {
+    "sha256": "aff7c2c9b2b64ba0ce8ede01920dccb0a707e50df3f60fc8729b27617212116f",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.200111.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.200211.Nino34.fcst.nc": {
+    "sha256": "f43e91becbe0bacf5a3860a78f50e37dc81c9b474077bbeaf78a9a820b770a52",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.200211.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.200311.Nino34.fcst.nc": {
+    "sha256": "39aea30866991612211327f4520e9fd2c92ed8aba73b3c8022a146e968e22fca",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.200311.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.200411.Nino34.fcst.nc": {
+    "sha256": "1b31ded46a746cf8710814873dee81692e1c0c7e67174c560baa42d49fb43892",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.200411.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.200511.Nino34.fcst.nc": {
+    "sha256": "0458a4b0634ac938b7602170cb1d78ea5abd31dfb5fa630089774ea4f852a628",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.200511.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.200611.Nino34.fcst.nc": {
+    "sha256": "c9dabcbff7c6b6ca72658ddec898accd7766458d37acb68b3b1292ef3767843c",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.200611.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.200711.Nino34.fcst.nc": {
+    "sha256": "0676ac8b9189ad543aec8e75b57af05f93cf75d892b90059e1a2ac9ab9f80935",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.200711.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.200811.Nino34.fcst.nc": {
+    "sha256": "279abc225703067b8df63aeda0088db66ae23dca96725873967b504a5485a51d",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.200811.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.200911.Nino34.fcst.nc": {
+    "sha256": "c332616006f4c45235706f024ed79fb6af6fa4bd69204987147c3ab01a337b0f",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.200911.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.201011.Nino34.fcst.nc": {
+    "sha256": "7b7102104260e38a0d8e7080b0168287cc71c433ddd42522771cca4a09de9fab",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.201011.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.201111.Nino34.fcst.nc": {
+    "sha256": "c36203f000edc09564c00af38e4a71c01fc147c316c5dff8b1a6c8c1f66c7d85",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.201111.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.201211.Nino34.fcst.nc": {
+    "sha256": "c1e0d175f0470be014d58571a995af8ad0e3521e67607a120018ccb510213c27",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.201211.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.201311.Nino34.fcst.nc": {
+    "sha256": "97d8fbb4fc8a45963e66237bea2bba471480b0f733617e83ff778f3ec3dd4a31",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.201311.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.201411.Nino34.fcst.nc": {
+    "sha256": "dabdae0e6e2cb443ee8a7aba3870e3dfb4448222dce2f4325420533d3671013e",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.201411.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.201511.Nino34.fcst.nc": {
+    "sha256": "dd9f0fc5ca7bfc27d407def80212a9c528fbe3078b5dbfe5e8bbf11621394c54",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.201511.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.201611.Nino34.fcst.nc": {
+    "sha256": "fefdc73dfb16a1c678a735eef6bd1716f10ebe722e0edea79e7a32e641d93712",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.201611.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.201711.Nino34.fcst.nc": {
+    "sha256": "3a6bdcd94bf5ffccb83529cba400ae5cf237c62b1a4d27297412d5ca4ba1d3f6",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.201711.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.201811.Nino34.fcst.nc": {
+    "sha256": "18aed79cafd81a2e2a2aeda9fa6b20ed67deaa0fcda871e219f3ef962d704aaa",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.201811.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.201911.Nino34.fcst.nc": {
+    "sha256": "d934147c6014b153af202d2539f05aa110cc7a30558daf93d9f59d4530042cee",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.201911.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.202011.Nino34.fcst.nc": {
+    "sha256": "f6c3532bab4dc0df3de46b4adc2994b041a6a6d01ab013d3c9f3384cea0520d8",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.202011.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/Hindcast/NCAR_CCSM4.tmpsfc.202111.Nino34.fcst.nc": {
+    "sha256": "0eaae5947d430dd3226ade92dc27703baf59a1b01df3febac11c82ef7a886f8c",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/hindcast_indices/NCAR_CCSM4.tmpsfc.202111.Nino34.fcst.nc"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/chunk_0000.json": {
+    "sha256": "0e19dd3f89bdcd2971620e2fbe926a45c64ba2509af148dc3c0440c72d65ee97",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/chunk_0000.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/chunk_0016.json": {
+    "sha256": "c2d287e22d8eeb82cb717ea668a8fc41aaa8258a0039bb4c5cfdc49567ad9008",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/chunk_0016.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/chunk_0032.json": {
+    "sha256": "abe098dfb73b4610c132d23c791710400c96d85051ac09275dc027c5b7eb644f",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/chunk_0032.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/chunk_0048.json": {
+    "sha256": "b392c291d6b501cac843aa9295f6ac67a300744a62849b5bfdb966c2dd7e0ae7",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/chunk_0048.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/chunk_0064.json": {
+    "sha256": "0795dc2409634e62c3209a2765e2d2ddfbf4199b86336a49d64a6ed7b4406d08",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/chunk_0064.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/chunk_0080.json": {
+    "sha256": "a247c0be1b3c29ee0326b121a58aaaf5df588ae166c466a0c78d5359e49bbe1e",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/chunk_0080.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/chunk_0096.json": {
+    "sha256": "7b813339ebfb66476e4062a3af5b6fa8285e3b76e3ded54b194e81784a8243b5",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/chunk_0096.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/chunk_0112.json": {
+    "sha256": "1a3720ef26196304359c0059b0a819467a6ecd8d00b8b22039df5d4dc91f7d9d",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/chunk_0112.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/chunk_0128.json": {
+    "sha256": "b4cbe74169862f3e22258f968619789c3bb19aa3f0433f10741486542ca7d398",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/chunk_0128.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/chunk_0144.json": {
+    "sha256": "a2ba802de572640f454a090f6fcd00697a5edd5e2f6b85d0054f8825d6a90957",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/chunk_0144.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/chunk_0160.json": {
+    "sha256": "72dbfe4ed7e98701bc72c27cae077e9e2dbcf1addf21b4bd550c9eb7ade7d3c0",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/chunk_0160.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/chunk_0176.json": {
+    "sha256": "5ef04a34fad289d19073d0026017d9f35050d349d7267b5484012cea1524c1d1",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/chunk_0176.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/chunk_0192.json": {
+    "sha256": "8e6a1ff368b0023955f0cbea3c565568395b386ec34fef9c34542d3ca22d740f",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/chunk_0192.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/chunk_0208.json": {
+    "sha256": "9c06a9aca98ea67119573e71be218bdb9b319fd9ceeb20dd46dc05494e9b2184",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/chunk_0208.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/chunk_0224.json": {
+    "sha256": "8b2e58239a04a67941a42cc0c52f3b9c53d3f316840a1a70c2f5d71d34acf3de",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/chunk_0224.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/chunk_0240.json": {
+    "sha256": "f063a87fee2b0a90ed75ef33e33f3133dc1b23925c78e4aac9890d71d8a17449",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/chunk_0240.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/chunk_0256.json": {
+    "sha256": "2b7f3aec15ac091c70719e956f2c150404d538c1c59a3d7b97597809624b2436",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/chunk_0256.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/chunk_0272.json": {
+    "sha256": "1254bb4cee74e1180219c498e54a0f5fc41184b88b840c2919eaefa395dce9e2",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/chunk_0272.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/header_http.json": {
+    "sha256": "b9a7f379dbe9c3ec335b87c97073f3600e7fa8b8a4f6dc0ac6a4db3e7c9c7240",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/header_http.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/independent_QA.json": {
+    "sha256": "838d84abfe0313e8c0e4a3d1171f5447a8c4d2621a04261269c70c7a3f3726eb",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/independent_QA.json"
+    ]
+  },
+  "NOAA/NMME_202611/CFSv2/metadata.json": {
+    "sha256": "11679122f30a6ec4c187331f7dcb04b79a158598d12ca050f2bbcee41306e620",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CFSv2/metadata.json"
+    ]
+  },
+  "NOAA/NMME_202611/CanESM5/chunk_0000.json": {
+    "sha256": "98ca0d153234de4b2e220066b05b412d246502f6d73b545862dd680750e34a13",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CanESM5/chunk_0000.json"
+    ]
+  },
+  "NOAA/NMME_202611/CanESM5/chunk_0016.json": {
+    "sha256": "d0ac06938070f77f09ddaabbf07e7e701f400918fcccddd1ce3e5aee944e134d",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CanESM5/chunk_0016.json"
+    ]
+  },
+  "NOAA/NMME_202611/CanESM5/chunk_0032.json": {
+    "sha256": "057ab3ea31ae6dbdcb6158922a43dae4155201c2226d25639f48015e5c1a2e9a",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CanESM5/chunk_0032.json"
+    ]
+  },
+  "NOAA/NMME_202611/CanESM5/chunk_0048.json": {
+    "sha256": "e70f70250c8773428651cb7e1807f4385f6ca9544ea387ca7cfa0055e236b96e",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CanESM5/chunk_0048.json"
+    ]
+  },
+  "NOAA/NMME_202611/CanESM5/chunk_0064.json": {
+    "sha256": "dec50afe35b2c080238e6c318a3927643bb91742ef2cba3e9c935faf5c9c8b7e",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CanESM5/chunk_0064.json"
+    ]
+  },
+  "NOAA/NMME_202611/CanESM5/chunk_0080.json": {
+    "sha256": "21bfe53d517f0512face8dc82b7db2ff4b7f3c486b4a1c0743afe5a0483161d6",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CanESM5/chunk_0080.json"
+    ]
+  },
+  "NOAA/NMME_202611/CanESM5/chunk_0096.json": {
+    "sha256": "9fe3e606314e865e6430d38b3ff84b2582c4ea03040daa1b92bf360a929a9749",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CanESM5/chunk_0096.json"
+    ]
+  },
+  "NOAA/NMME_202611/CanESM5/chunk_0112.json": {
+    "sha256": "f0aa45f400eea1c56bac0110948d5a013eee337f3f835817ea648105367fc853",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CanESM5/chunk_0112.json"
+    ]
+  },
+  "NOAA/NMME_202611/CanESM5/chunk_0128.json": {
+    "sha256": "23e3770e269163add17112b57b4583dfb6fce0950fb50a82a61895a5ef455f83",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CanESM5/chunk_0128.json"
+    ]
+  },
+  "NOAA/NMME_202611/CanESM5/chunk_0144.json": {
+    "sha256": "586a6beb90264263e464de171ab3ecde29e1a1770549dc73357ec98e190c2999",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CanESM5/chunk_0144.json"
+    ]
+  },
+  "NOAA/NMME_202611/CanESM5/chunk_0160.json": {
+    "sha256": "33474e928696a0c0d8755506af197c991ebf0e071c0a28cd2088200fe2ae7020",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CanESM5/chunk_0160.json"
+    ]
+  },
+  "NOAA/NMME_202611/CanESM5/chunk_0176.json": {
+    "sha256": "cca8b89b1afa222a25fbfe248b9b96e4cd6cfb5054ead7e9de5c0099f31ffced",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CanESM5/chunk_0176.json"
+    ]
+  },
+  "NOAA/NMME_202611/CanESM5/header_http.json": {
+    "sha256": "f6c4e9032d2932e24e1e57248c89677ecfeaebf393991b20e8adf24d8763b166",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CanESM5/header_http.json"
+    ]
+  },
+  "NOAA/NMME_202611/CanESM5/independent_QA.json": {
+    "sha256": "9d491d24dbde929d331f51e85400656541a1f76d4efdb5acb60caaa29c5e5c3f",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CanESM5/independent_QA.json",
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/GEM5.2_NEMO/independent_QA.json"
+    ]
+  },
+  "NOAA/NMME_202611/CanESM5/metadata.json": {
+    "sha256": "49195498d1ed03608fc6e520d9d1bf5274c5d230cf105bc10264b327bb214776",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/CanESM5/metadata.json"
+    ]
+  },
+  "NOAA/NMME_202611/GEM5.2_NEMO/chunk_0000.json": {
+    "sha256": "403d658da2177f9a4dbf9e1ed98039b466b0485b347c25f3fc96794837098735",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/GEM5.2_NEMO/chunk_0000.json"
+    ]
+  },
+  "NOAA/NMME_202611/GEM5.2_NEMO/chunk_0016.json": {
+    "sha256": "a5850cd5b97b391ca4f09833eda65abbb9c94b3dffd5317deb4a1c74f85c0bfd",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/GEM5.2_NEMO/chunk_0016.json"
+    ]
+  },
+  "NOAA/NMME_202611/GEM5.2_NEMO/chunk_0032.json": {
+    "sha256": "b13f23920c854cd830161ad4ff9a419434446d20f2c634786a18bb3dd59c7f3f",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/GEM5.2_NEMO/chunk_0032.json"
+    ]
+  },
+  "NOAA/NMME_202611/GEM5.2_NEMO/chunk_0048.json": {
+    "sha256": "314ea622d855a85d90889a9e0c8765ba04bbce885e73b8df6940cf6e6bb9d8f0",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/GEM5.2_NEMO/chunk_0048.json"
+    ]
+  },
+  "NOAA/NMME_202611/GEM5.2_NEMO/chunk_0064.json": {
+    "sha256": "7179378e0180beb5fc3fc9067ca06222106b526362d345c56f6108ad458a8d26",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/GEM5.2_NEMO/chunk_0064.json"
+    ]
+  },
+  "NOAA/NMME_202611/GEM5.2_NEMO/chunk_0080.json": {
+    "sha256": "4db3402e0166c0ed5b21064a7efd14abaab7f9c0e07c83fe702d7825b05d929e",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/GEM5.2_NEMO/chunk_0080.json"
+    ]
+  },
+  "NOAA/NMME_202611/GEM5.2_NEMO/chunk_0096.json": {
+    "sha256": "a7cadb92cad1ce9ec472b1915a981e319644dfa06eb864dc2b942750828c7687",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/GEM5.2_NEMO/chunk_0096.json"
+    ]
+  },
+  "NOAA/NMME_202611/GEM5.2_NEMO/chunk_0112.json": {
+    "sha256": "c1e4170bf03c9bd0ca4c83846ff3283661c6d927c7f25f90d46c8f3cef72e596",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/GEM5.2_NEMO/chunk_0112.json"
+    ]
+  },
+  "NOAA/NMME_202611/GEM5.2_NEMO/chunk_0128.json": {
+    "sha256": "c96c267dfaa1fc9d164dca1aa49b5f85e411dbf96c7838c840e7de98135c87a2",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/GEM5.2_NEMO/chunk_0128.json"
+    ]
+  },
+  "NOAA/NMME_202611/GEM5.2_NEMO/chunk_0144.json": {
+    "sha256": "ed5f8af1c4de34355b4cf0c3be4152fa7df78ed000037830b4495e741f85f093",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/GEM5.2_NEMO/chunk_0144.json"
+    ]
+  },
+  "NOAA/NMME_202611/GEM5.2_NEMO/chunk_0160.json": {
+    "sha256": "15ba9326d2f1417c9dac5a003060bac6f7df3cd4f12483e7f6311273c114b955",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/GEM5.2_NEMO/chunk_0160.json"
+    ]
+  },
+  "NOAA/NMME_202611/GEM5.2_NEMO/chunk_0176.json": {
+    "sha256": "131f14f95cb2ae90105754b58cbb799a91af4af0bff7f0a1bd25508f53651e44",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/GEM5.2_NEMO/chunk_0176.json"
+    ]
+  },
+  "NOAA/NMME_202611/GEM5.2_NEMO/header_http.json": {
+    "sha256": "663d4b6a3e00f9a6139d14b129e928d28e7ac3879344c3a1952c38d9c55c30ff",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/GEM5.2_NEMO/header_http.json"
+    ]
+  },
+  "NOAA/NMME_202611/GEM5.2_NEMO/metadata.json": {
+    "sha256": "1eb8ac48a04497c5bb51a16bacb4c40ce1f9ddcb2b975363879f5b0354d968b4",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/GEM5.2_NEMO/metadata.json"
+    ]
+  },
+  "NOAA/NMME_202611/NCAR_CCSM4/chunk_0000.json": {
+    "sha256": "145ed10339f423b399681a877a7b699a23bdc05009a6a13db838307bc21e477a",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/NCAR_CCSM4/chunk_0000.json"
+    ]
+  },
+  "NOAA/NMME_202611/NCAR_CCSM4/chunk_0016.json": {
+    "sha256": "02f436426cf8e14e456e6611ecb551b440ce099ebb4770d7db1bac23747b2796",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/NCAR_CCSM4/chunk_0016.json"
+    ]
+  },
+  "NOAA/NMME_202611/NCAR_CCSM4/chunk_0032.json": {
+    "sha256": "c2de6680d4787a1fe49e395d2b98b812167cb8d561271795fb981e0c6428f0b5",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/NCAR_CCSM4/chunk_0032.json"
+    ]
+  },
+  "NOAA/NMME_202611/NCAR_CCSM4/chunk_0048.json": {
+    "sha256": "52c34050232fd976ac6766ae772c550be9d8a3ccdbae75eebe54ec047578c28f",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/NCAR_CCSM4/chunk_0048.json"
+    ]
+  },
+  "NOAA/NMME_202611/NCAR_CCSM4/chunk_0064.json": {
+    "sha256": "335e8742f80cdfd20b12ad187cb4a90cb3a40157c6e87141fe2e71503d996eff",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/NCAR_CCSM4/chunk_0064.json"
+    ]
+  },
+  "NOAA/NMME_202611/NCAR_CCSM4/chunk_0080.json": {
+    "sha256": "bc19bddd9af40e7cd11e37e992d430e005a6daa9f7e2b61e76212b24dbd45186",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/NCAR_CCSM4/chunk_0080.json"
+    ]
+  },
+  "NOAA/NMME_202611/NCAR_CCSM4/header_http.json": {
+    "sha256": "c8a601790a00886aeda4e64ea27447d27ef489e21c8f65607efd1ab06a7fa58e",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/NCAR_CCSM4/header_http.json"
+    ]
+  },
+  "NOAA/NMME_202611/NCAR_CCSM4/independent_QA.json": {
+    "sha256": "9f957fafc7873951fb5ca71427acecaef327325dbf45e61c49d22d4b7785149a",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/NCAR_CCSM4/independent_QA.json",
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/NCAR_CESM1/independent_QA.json"
+    ]
+  },
+  "NOAA/NMME_202611/NCAR_CCSM4/metadata.json": {
+    "sha256": "b71116990b2d3cacc1500d498bd847537cdb5c65d48730996259c2851b419955",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/NCAR_CCSM4/metadata.json"
+    ]
+  },
+  "NOAA/NMME_202611/NCAR_CESM1/chunk_0000.json": {
+    "sha256": "a83ee70a16540a8dd7ccfd9150935f7b1797933b52fe146b606ed4250385d3dd",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/NCAR_CESM1/chunk_0000.json"
+    ]
+  },
+  "NOAA/NMME_202611/NCAR_CESM1/chunk_0016.json": {
+    "sha256": "dceaed8d9820db8452932737ef7b24f1df623d8ec1f042e3086551b351368792",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/NCAR_CESM1/chunk_0016.json"
+    ]
+  },
+  "NOAA/NMME_202611/NCAR_CESM1/chunk_0032.json": {
+    "sha256": "a1a417510a46e3dc9db5dddc4253d324a6e848e710e9fb67e18e031e4535deff",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/NCAR_CESM1/chunk_0032.json"
+    ]
+  },
+  "NOAA/NMME_202611/NCAR_CESM1/chunk_0048.json": {
+    "sha256": "02312b541848697a4e16a1f03b3daa7c6542174dc8a64b8d0b827e93446011f7",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/NCAR_CESM1/chunk_0048.json"
+    ]
+  },
+  "NOAA/NMME_202611/NCAR_CESM1/chunk_0064.json": {
+    "sha256": "f6865ad7a399435f1855cac80af6f4102aa88cf9bd7ca335201e5ee2d882c9c6",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/NCAR_CESM1/chunk_0064.json"
+    ]
+  },
+  "NOAA/NMME_202611/NCAR_CESM1/chunk_0080.json": {
+    "sha256": "025c3c89357cd68c1f49dc7fac64e3400ed64de7cdf850ca78030633df7e19ac",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/NCAR_CESM1/chunk_0080.json"
+    ]
+  },
+  "NOAA/NMME_202611/NCAR_CESM1/header_http.json": {
+    "sha256": "437b5697a51d5c1aca4767b3269829e33bc853a3074a9d9defccb4e392c28de0",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/NCAR_CESM1/header_http.json"
+    ]
+  },
+  "NOAA/NMME_202611/NCAR_CESM1/metadata.json": {
+    "sha256": "529094adee062ca434756b1d38bb2ea8f0c2d5be77271a61c6211a54b26e49e1",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/nmme/202611/NCAR_CESM1/metadata.json"
+    ]
+  },
+  "NOAA/cpc_strength.html": {
+    "sha256": "277bbd524e9a01d4864d356698eeaecd180c56b97ffa177b6dd5654f5c7bc647",
+    "paths": [
+      "original/Reproduction/workflow/nearterm/inputs/web/cpc_strength.html"
+    ]
+  },
+  "NOAA/observed_ersst_nino34.txt": {
+    "sha256": "a34ac11e9be08db0cef123ddaee759417be14d01fac12000ca4c5b8fbbad5f25",
+    "paths": [
+      "addendum/Reproduction/Analysis_Package/Reproduction/workflow/nearterm/inputs/web/observed_ersst_nino34.txt",
+      "original/Reproduction/workflow/nearterm/inputs/web/observed_ersst_nino34.txt"
+    ]
+  },
+  "NaturalEarth/ne_10m_admin_0_countries.zip": {
+    "sha256": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+    "paths": [
+      "addendum/Provenance/ne_10m_admin_0_countries.zip",
+      "original/Provenance/ne_10m_admin_0_countries.zip"
+    ]
+  }
+}
