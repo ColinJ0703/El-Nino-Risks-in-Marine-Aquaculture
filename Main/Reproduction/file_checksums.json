@@ -145,9 +145,9 @@
     "newline": "crlf"
   },
   "Main/Reproduction/prepare_reproduction.py": {
-    "sha256": "398bed6c492d6f28236722c748f57511c70acdb63f5833ce437a6cf43091f363",
-    "lf_sha256": "398bed6c492d6f28236722c748f57511c70acdb63f5833ce437a6cf43091f363",
-    "newline": "lf"
+    "sha256": "2616860d0a38c8831532f0d76923be35616c8e04cc4f6528a908c9c6c939788c",
+    "lf_sha256": "1a0eb13244a1896f2a38fbb746d2fbed76e453e7b93d2d1ad6adec118a50b181",
+    "newline": "crlf"
   },
   "Main/Reproduction/reproduce_figure.py": {
     "sha256": "24c17caf4ed887f12662c3489472c2581958f4cc45c77800554ad1401f144824",
@@ -176,8 +176,8 @@
   },
   "Marine_Aquaculture_Panel_Data.xlsx": "5bc00d84c6caf1c924d14c75492c2ebf9ad513b307f18eaa256fe4778702f420",
   "README.md": {
-    "sha256": "ffb7452e29acbf85fe4c401848a766d4b72ca4c77cd6327b47c859529cbb4544",
-    "lf_sha256": "d7b09b90549ebf59f0f7ded307ffdc0054dccf30bca341a1ac4299e83f195997",
+    "sha256": "1ce6bbbe12c27b3c57362d3f228ceb02a3103f5d2590ace66d832181624fa1f0",
+    "lf_sha256": "89517ace245788e30819991d7c7c63edf0b408bb4a82a861afc52add4426a265",
     "newline": "crlf"
   },
   "SI/Part1/Fig_S01/Data.zip": "86d5ad6762db4e5c3d0c691b1de70dd3d786a8dca5fd974470d9508c8f89ff54",
@@ -387,5 +387,7 @@
   "SI/Tables/Supplementary_Data_2_updated.xlsx": "6b3bea19c8332f289837982b6ca4438c1d3d965b2cc55a3a3282d23d87ae9ae5",
   "SI/Tables/Supplementary_Data_3.xlsx": "a1c7743319a29022f13ed2d2228e01f2d63c2505ed198f3c789b9f1ee1e78bf3",
   "SI/Tables/Supplementary_Data_3_full_csv.zip": "1884fa83caa58e4ddca15cb4944dd6c50ffc5f6a116ecba8516a2daf43ae75dd",
-  "SI/Tables/Supplementary_Data_4.zip": "e10e06d4ec285ccf5b2ae895e4c8e0912f45f753a03feb4bb9eab5a44b7278d4"
+  "SI/Tables/Supplementary_Data_4.zip": "713fcca9d66d95eac02250976caae7256d084ae9ddd1a98101350a5686964dcf",
+  "SI/Tables/paired_outcomes_production.npz": "e8883c7f206923d31b0b6da591544af103333594230028f3ebf75a74ba733a7e",
+  "SI/Tables/paired_outcomes_sourcing.npz": "55f5dd421c7799fb873a335ec5587e4a3e59be37bd89c1ec4bd9b007f6a30785"
 }
