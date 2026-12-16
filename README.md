@@ -1,4 +1,4 @@
-# El Niño risks in marine aquaculture
+# From coast to consumer: Disparities in El Niño risk across global marine aquaculture
 
 [Marine_Aquaculture_Panel_Data.xlsx](Marine_Aquaculture_Panel_Data.xlsx) contains the historical, seasonal and scenario data, with an index and field definitions. [Main](Main) contains the main and Extended Data figures. [SI](SI) groups the 27 supplementary figures by part. Each figure folder has one data file, one Python entry point and one approved PDF. In a data ZIP, the CSV files preserve the archived source tables. [Shared code and inputs](Main/Reproduction) are grouped in ZIP files. The reproduction entry points unpack the required files into a separate working directory. Keep the numbered ZIP parts in their repository folders. Preparation joins them and verifies the original file hashes. The analysis code ZIP can be opened directly to inspect the scripts. [Supplementary data tables](SI/Tables) are separate from the figure data.
 
@@ -15,6 +15,23 @@ After preparation, the following optional command recalculates the outcomes from
 
 ```bash
 python ../aquaculture-work/addendum/global_adaptation/analyze_global_adaptation.py ../aquaculture-work/original ../aquaculture-work/reference/Supplementary_Data_2_full_csv_updated.zip ../aquaculture-adaptation
+```
+
+## Historical disparities across economies
+
+[Section S1.6 analysis](SI/Part1/historical_disparities.py) compares the 1990–2020 gross production loss rate (gross production loss divided by observed production) and the consumer El Niño risk footprint (ENRF, mapped gross risk divided by covered supply). The comparison uses the same 64 economies as [Fig. S7](SI/Part1/Fig_S07/Data.csv). Each economy has equal weight. The spread is the 90th percentile minus the 10th percentile. The difference in spreads is the production spread minus the ENRF spread, in percentage points. Ranks run from highest to lowest, with average ranks for ties.
+
+The [companion archive to Supplementary Data 1](SI/Tables/Supplementary_Data_1_disparities.zip) contains three tables.
+
+- `economies.csv` gives the fitted rates, denominators, coverage and ranks.
+- `summary.csv` reports fitted values and paired empirical ranges for the main sample, higher coverage thresholds (80% and 90%), complete 31-year records and economies with a domestic supply link.
+- `paired_refits.csv` contains results for all 1,000 paired refits in each sample. Each sample uses the same refit identifiers.
+
+From the repository root, run the first command to check the deposited tables against the historical inputs and Fig. S7. The second command writes a new archive to an unused path. Both require NumPy and pandas and use the archived paired refits directly.
+
+```bash
+python SI/Part1/historical_disparities.py
+python SI/Part1/historical_disparities.py --output ../historical_disparities.zip
 ```
 
 ## Reproduce
