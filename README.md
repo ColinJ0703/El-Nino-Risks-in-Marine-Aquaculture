@@ -1,4 +1,4 @@
-# From coast to consumer: Disparities in El Niño risk across global marine aquaculture
+# From coast to consumer: Disparity of El Niño risks in global marine aquaculture
 
 [Marine_Aquaculture_Panel_Data.xlsx](Marine_Aquaculture_Panel_Data.xlsx) contains the historical, seasonal and scenario data, with an index and field definitions. [Main](Main) contains the main and Extended Data figures. [SI](SI) groups the 27 supplementary figures by part. Each figure folder has one data file, one Python entry point and one approved PDF. In a data ZIP, the CSV files preserve the archived source tables. [Shared code and inputs](Main/Reproduction) are grouped in ZIP files. The reproduction entry points unpack the required files into a separate working directory. Keep the numbered ZIP parts in their repository folders. Preparation joins them and verifies the original file hashes. The analysis code ZIP can be opened directly to inspect the scripts. [Supplementary data tables](SI/Tables) are separate from the figure data.
 
