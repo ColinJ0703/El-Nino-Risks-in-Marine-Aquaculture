@@ -44,7 +44,7 @@ Fig. S3,Fig. 4,Model response and exposure support.,SI/Part1/Fig_S03/Data.zip | 
 Fig. S4,Fig. 5,Sensitivity to exposure grouping.,SI/Part1/Fig_S04/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
 Fig. S5,Fig. 6,Annual loss uncertainty and sample composition.,SI/Part1/Fig_S05/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
 Fig. S6,Fig. 8,Producer losses and consumer risk origins.,SI/Part1/Fig_S06/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
-Fig. S7,Fig. 7b,Relative producer and consumer risks.,SI/Part1/Fig_S07/Data.csv | Archived Fig. 7b retained. Fig. 7a is summarized in Note 1 and its complete coefficient grid remains in the archive.
+Fig. S7,Fig. 7b,Disparities in gross production loss rates and consumer risk footprints.,SI/Part1/Fig_S07/Data.csv | SI/Tables/Supplementary_Data_1_disparities.zip | Archived Fig. 7b retained. Fig. 7a is summarized in Note 1 and its complete coefficient grid remains in the archive.
 Fig. S8,Fig. 26 (former Fig. S3),Conditional production-share evaluation,SI/Part1/Fig_S08/Data.xlsx | Supplementary_Fig_S8_SourceData.xlsx | Supplementary Data 2
 Fig. S9,Fig. 12,Coastal exposure diagnostics and modelled loss accounting.,SI/Part2/Fig_S09/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
 Fig. S10,Fig. 13,Inference and country influence diagnostics.,SI/Part2/Fig_S10/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
@@ -65,7 +65,7 @@ Fig. S24,Fig. 23,Time-targeted capacity allocation and overlapping benefits.,SI/
 Fig. S25,Fig. 25,"Capacity allocation, source protection and sourcing.",SI/Part4/Fig_S25/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
 Fig. S26,Fig. 10,Matched annual lag responses.,SI/Part2/Fig_S26/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
 Fig. S27,Fig. 11,Sensitivity of joint lag associations.,SI/Part2/Fig_S27/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
-Supplementary Note 1,1,Historical production response and uncertainty,See matching note and table/figure identifiers in archives.
+Supplementary Note 1,1,Historical production response and uncertainty,See matching note and table/figure identifiers in archives. Section S1.6 | SI/Part1/historical_disparities.py | SI/Tables/Supplementary_Data_1_disparities.zip
 Supplementary Note 2,7,Independent evaluation using 2021–2024 production records,See matching note and table/figure identifiers in archives.
 Supplementary Note 3,3,National loss differences and potential modifiers,See matching note and table/figure identifiers in archives.
 Supplementary Note 4,4,Long-term loss burden and contributions of growth,See matching note and table/figure identifiers in archives.
