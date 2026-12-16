@@ -137,6 +137,26 @@ def copy_inputs(locate, layout, workdir, checks=None):
                         shutil.copyfile(location, destination)
 
 
+def restore_paired_outcomes(tables, target):
+    """Combine the two Supplementary Data 4 files without changing the NumPy arrays."""
+    # NPZ stores one NPY member per array. Both files carry the same row indices.
+    with ZipFile(tables / "paired_outcomes_production.npz") as production, \
+            ZipFile(tables / "paired_outcomes_sourcing.npz") as sourcing:
+        common = {"model.npy", "draw.npy"}
+        if set(production.namelist()) & set(sourcing.namelist()) != common:
+            raise ValueError("Unexpected shared arrays in Supplementary Data 4")
+        for key in common:
+            if production.read(key) != sourcing.read(key):
+                raise ValueError(f"Unmatched model or refit index: {key}")
+        with ZipFile(target, "w", compression=ZIP_DEFLATED) as output:
+            for part in (production, sourcing):
+                for name in part.namelist():
+                    if part is sourcing and name in common:
+                        continue
+                    with output.open(name, "w", force_zip64=True) as member:
+                        member.write(part.read(name))
+
+
 def prepare(workdir, layout, local_inputs):
     if workdir.exists() and (not workdir.is_dir() or any(workdir.iterdir())):
         raise ValueError(f"Choose a fresh empty work directory: {workdir}")
@@ -150,6 +170,7 @@ def prepare(workdir, layout, local_inputs):
         copy_inputs(lambda name: local_inputs / relative(name),
                     {name: row["paths"] for name, row in upstream.items()}, workdir)
     reference = workdir / "reference"
+    restore_paired_outcomes(ROOT / "SI" / "Tables", reference / "paired_outcomes.npz")
     with ZipFile(reference / "Model_Input_Tables.zip", "w", compression=ZIP_DEFLATED) as archive:
         for name in MODEL_TABLES:
             archive.write(workdir / "original" / relative(name), name)
