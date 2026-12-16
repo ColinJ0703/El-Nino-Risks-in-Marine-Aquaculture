@@ -176,9 +176,9 @@
   },
   "Marine_Aquaculture_Panel_Data.xlsx": "5bc00d84c6caf1c924d14c75492c2ebf9ad513b307f18eaa256fe4778702f420",
   "README.md": {
-    "lf_sha256": "46e1b57e8ae7b723d78f1cd0fbdb26e6115680dca3620586a015428ae66ead2f",
+    "lf_sha256": "08100d79f2d293134b1d22b639dd7ed230fb5fe78e618fb70fc32f09fd626db7",
     "newline": "crlf",
-    "sha256": "7c5e71708fdafc33854511a2de91c7fe5af44cd8e6b0a9b6515c9ac3a797729e"
+    "sha256": "dba6f7a871df8edb8e299f00e3a8e79f68456ce0454a42eed7f4200c10ce9178"
   },
   "SI/Part1/Fig_S01/Data.zip": "86d5ad6762db4e5c3d0c691b1de70dd3d786a8dca5fd974470d9508c8f89ff54",
   "SI/Part1/Fig_S01/Figure.pdf": "7032176073544879ef246b6277c1d7663db2daab1afe9389ba7154bd75c870df",
@@ -239,6 +239,11 @@
     "lf_sha256": "134e4ebb415d8c2458edf09ca05ef9c60d36d4e523edd15a3b14b3a0c4692493",
     "newline": "lf",
     "sha256": "134e4ebb415d8c2458edf09ca05ef9c60d36d4e523edd15a3b14b3a0c4692493"
+  },
+  "SI/Part1/historical_diagnostics.py": {
+    "lf_sha256": "202c6af4b01f7953c1cb8d4c2feda3c3a9da1700632a30bd35bcbd0f18db508e",
+    "newline": "lf",
+    "sha256": "202c6af4b01f7953c1cb8d4c2feda3c3a9da1700632a30bd35bcbd0f18db508e"
   },
   "SI/Part1/historical_disparities.py": {
     "lf_sha256": "072ee82c5eb6dc0bc2ffdc248705f7af6eccc30e8d01914c024a6df641dbd9bb",
@@ -383,11 +388,12 @@
     "sha256": "134e4ebb415d8c2458edf09ca05ef9c60d36d4e523edd15a3b14b3a0c4692493"
   },
   "SI/Supplementary_Material_Crosswalk.csv": {
-    "lf_sha256": "e39f599eda917db2bb9f5e68defd175cd377a035def11488525e91ebc3f43c0f",
+    "lf_sha256": "48a2f6cf519eab92a83b5ffe5fb1cf122c63b7bbcc1f1d4d3b05bd261bced8df",
     "newline": "lf",
-    "sha256": "e39f599eda917db2bb9f5e68defd175cd377a035def11488525e91ebc3f43c0f"
+    "sha256": "48a2f6cf519eab92a83b5ffe5fb1cf122c63b7bbcc1f1d4d3b05bd261bced8df"
   },
   "SI/Tables/Supplementary_Data_1.xlsx": "4575efd667ffc09b10ca311f2f88a6fb2ce15d9d9e4aee0a6e34e956475d3f6f",
+  "SI/Tables/Supplementary_Data_1_diagnostics.zip": "886012d176dacf2a5081d0189e4f59438a3ee26d210bac77f643cc672d38765a",
   "SI/Tables/Supplementary_Data_1_disparities.zip": "a56b45292bbc5482be584f5e62c4efd1c00e2a3569ebc008ff89839a343d6618",
   "SI/Tables/Supplementary_Data_2.zip": "bf9f12696bdebe34ff72fa462c0b0f2d11df723e2bed4c4460ad2cf9fe994612",
   "SI/Tables/Supplementary_Data_2_updated.xlsx": "6b3bea19c8332f289837982b6ca4438c1d3d965b2cc55a3a3282d23d87ae9ae5",
