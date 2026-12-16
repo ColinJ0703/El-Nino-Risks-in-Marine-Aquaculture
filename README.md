@@ -34,6 +34,19 @@ python SI/Part1/historical_disparities.py
 python SI/Part1/historical_disparities.py --output ../historical_disparities.zip
 ```
 
+## Historical exposure and production diagnostics
+
+[Supplementary Data 1, historical diagnostics](SI/Tables/Supplementary_Data_1_diagnostics.zip) contains the additional sensitivity analyses in Supplementary Notes 1, 2, 3 and 9. Its README describes the columns, model specifications and interval definitions. The archive accompanies the existing workbooks and figure data.
+
+[The diagnostic script](SI/Part1/historical_diagnostics.py) reads the panel workbook and the three shared input archives in Main/Reproduction directly. It compares regional controls, event omissions, spatial assignments, held-out production shares, monthly coastal temperature and annual chlorophyll associations, and lead tests. The spatial rankings are descriptive. Held-out shares use realised climate inputs. Fig. S11 and Table S8 retain the archived exposure index. The additional annual chlorophyll results use the primary LOWESS30 index.
+
+After installing the requirements below, run the first command to refit the models and check the results against the deposited archive. The second command creates a new ZIP at an unused path. No preparation step or external data download is required.
+
+```bash
+python SI/Part1/historical_diagnostics.py --verify
+python SI/Part1/historical_diagnostics.py --output ../historical_diagnostics.zip
+```
+
 ## Reproduce
 
 Install Python 3.14 dependencies from the repository root. Use Node.js, Playwright and Arial to render the supplementary figures.
