@@ -65,13 +65,13 @@ Fig. S24,Fig. 23,Time-targeted capacity allocation and overlapping benefits.,SI/
 Fig. S25,Fig. 25,"Capacity allocation, source protection and sourcing.",SI/Part4/Fig_S25/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
 Fig. S26,Fig. 10,Matched annual lag responses.,SI/Part2/Fig_S26/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
 Fig. S27,Fig. 11,Sensitivity of joint lag associations.,SI/Part2/Fig_S27/Data.zip | See the frozen original analysis package figure and panel/source-data indices.
-Supplementary Note 1,1,Historical production response and uncertainty,See matching note and table/figure identifiers in archives. Section S1.6 | SI/Part1/historical_disparities.py | SI/Tables/Supplementary_Data_1_disparities.zip
-Supplementary Note 2,7,Independent evaluation using 2021–2024 production records,See matching note and table/figure identifiers in archives.
-Supplementary Note 3,3,National loss differences and potential modifiers,See matching note and table/figure identifiers in archives.
+Supplementary Note 1,1,Historical production response and uncertainty,"See matching note and table/figure identifiers in archives. Section S1.6 | SI/Part1/historical_disparities.py | SI/Tables/Supplementary_Data_1_disparities.zip | Sections S1.1–S1.3, coefficients, paired_regional, exclusions, spatial_summary and event_interactions in SI/Tables/Supplementary_Data_1_diagnostics.zip | SI/Part1/historical_diagnostics.py"
+Supplementary Note 2,7,Production-share evaluation in 2021–2024 and historical event windows,"See matching note and table/figure identifiers in archives. | Section S2.4, holdout_summary and paired_holdout_summary in SI/Tables/Supplementary_Data_1_diagnostics.zip | SI/Part1/historical_diagnostics.py"
+Supplementary Note 3,3,National loss differences and potential modifiers,"See matching note and table/figure identifiers in archives. | Sections S3.2 and S3.10, monthly_sst, annual_environment and annual_products in SI/Tables/Supplementary_Data_1_diagnostics.zip | SI/Part1/historical_diagnostics.py"
 Supplementary Note 4,4,Long-term loss burden and contributions of growth,See matching note and table/figure identifiers in archives.
 Supplementary Note 5,5,Seasonal forecast application for 2026–2027,See matching note and table/figure identifiers in archives.
 Supplementary Note 6,8,Standardized comparison of El Niño episodes,See matching note and table/figure identifiers in archives.
 Supplementary Note 7,9,2027 seasonal production and consumer risk mapping,See matching note and table/figure identifiers in archives.
 Supplementary Note 8,6,"Source protection, capacity and sourcing",See matching note and table/figure identifiers in archives.
-Supplementary Note 9,2,Timing of production responses,See matching note and table/figure identifiers in archives.
+Supplementary Note 9,2,Timing of production responses,"See matching note and table/figure identifiers in archives. | Matched lead tests, lead_tests and timing_joint in SI/Tables/Supplementary_Data_1_diagnostics.zip | SI/Part1/historical_diagnostics.py"
 Supplementary Note 10,New,Concentration and cross-market overlap of mapped gross risk by origin,Supplementary Data 3 and addendum/concentration/market_overlap.py.
