@@ -4,7 +4,14 @@
 
 The archived source tables are available in Supplementary Data 2. Two joint-draw CSV tables use XZ compression. The preparation script restores the gzip CSV files used in the analysis.
 
-Supplementary Data 4 contains the economy-wide adaptation tables. To regenerate the paired arrays in paired_outcomes.npz, run the following command after preparing the working directory.
+[Supplementary Data 4](SI/Tables/Supplementary_Data_4.zip) contains the adaptation tables and analysis summary. Two companion files contain all 4,000 combinations of four climate models and 1,000 paired historical refits. Either file can be opened directly with `numpy.load` using `allow_pickle=False`.
+
+- [Production and timing](SI/Tables/paired_outcomes_production.npz) covers 96 producer economies. The first axis of each outcome array corresponds to the model and refit.
+- [Sourcing and combined scenarios](SI/Tables/paired_outcomes_sourcing.npz) covers 184 destinations under two network weighting schemes. Each row represents a destination and weighting scheme. Columns follow the same model and refit order as the production file.
+
+The preparation command below combines both files into `reference/paired_outcomes.npz` in the working directory. The shared `model` and `draw` indices are checked before merging. No model fitting is required to read the deposited results.
+
+After preparation, the following optional command recalculates the outcomes from the analysis inputs.
 
 ```bash
 python ../aquaculture-work/addendum/global_adaptation/analyze_global_adaptation.py ../aquaculture-work/original ../aquaculture-work/reference/Supplementary_Data_2_full_csv_updated.zip ../aquaculture-adaptation
